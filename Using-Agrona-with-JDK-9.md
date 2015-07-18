@@ -10,6 +10,8 @@ Gradle sets the max perm gen size in its jvm arguments, this is an unrecognized 
 echo "org.gradle.jvmargs=" >> ~/.gradle/gradle.properties
 ```
 
+TODO: tools.jar
+
 Module Exports
 --------------
 
