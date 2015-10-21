@@ -3,7 +3,7 @@
 * Allow for better inlining of UnsafeBuffer bounds check.
 
 ### 0.4.4 (25 Sep 2015)
-* Performance for iteration of hash maps.
+* Performance improvements for iteration of hash maps.
 * Reduced clustering in hash maps.
 * Improved performance of bounds checks on UnsafeBuffer.
 * Fix race conditions in rapidly cycling the lifecycle of AgentRunners in tests.
