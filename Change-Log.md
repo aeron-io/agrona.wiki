@@ -14,3 +14,18 @@
 * Off-heap buffer for storing records.
 * Fix bug with primitive maps size method.
 * Added NioSelectedKeySet.
+
+### 0.4.2 (27 Jul 2015)
+* Improved Javadoc.
+
+### 0.4.1 (20 Jul 2015)
+* Improved Javadoc.
+* Bugfixes to primitive hash maps.
+* Update to Gradle 2.5.
+
+### 0.4 (09 Jul 2015)
+* Removed unused classes.
+* Added EpochClock.
+* Added LruCache.
+* Fixed Counter reset bug on allocation.
+* Update to Gradle 2.4.
