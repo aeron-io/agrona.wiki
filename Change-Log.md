@@ -29,3 +29,19 @@
 * Added LruCache.
 * Fixed Counter reset bug on allocation.
 * Update to Gradle 2.4.
+
+### 0.3.1 (27 Apr 2015)
+* Verify alignment on off-heap data structures.
+* Added SIGINT support.
+* Bugfix for Broadcast Buffer.
+
+### 0.3 (18 Mar 2015)
+* Idle strategies and AgentRunner.
+* Hash Sets.
+* Source expander.
+
+### 0.2 (10 Feb 2015)
+* Clean up release after extraction from Aeron.
+
+### 0.1 (16 Jan 2015)
+* Initial Release.
