@@ -1,4 +1,4 @@
-### 0.4.6 (03 NOv 2015)
+### 0.4.6 (03 Nov 2015)
 * RingBuffer can be unblocked when the producer dies.
 * Expose positions counters from RingBuffer for tracking.
 * Growable primitive Sets.
