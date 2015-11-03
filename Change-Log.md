@@ -1,3 +1,12 @@
+### 0.4.6 (03 NOv 2015)
+* RingBuffer can be unblocked when the producer dies.
+* Expose positions counters from RingBuffer for tracking.
+* Growable primitive Sets.
+* InputStream and OutputStream wrappers for direct buffers.
+* Free up space in queues as they are drained.
+* Improve CompositeAgent error handling and allow arbitrary number of agents.
+* Update to Gradle 2.8 and Checkstyle 6.11.2.
+
 ### 0.4.5 (14 Oct 2015)
 * Performance improvements to FIFO structures
 * Allow for better inlining of UnsafeBuffer bounds check.
