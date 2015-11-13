@@ -1,3 +1,6 @@
+### 0.4.7 (13 Nov 2015)
+* Bugfixes for the RingBuffer and LruCache.
+
 ### 0.4.6 (03 Nov 2015)
 * RingBuffer can be unblocked when the producer dies.
 * Expose positions counters from RingBuffer for tracking.
