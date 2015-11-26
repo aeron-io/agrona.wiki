@@ -1,3 +1,9 @@
+### 0.4.8 (26 Nov 2015)
+* Generate Long2ObjectHashMap
+* Added [Int|Long]2ObjectCache
+* Expand primitive map functionality for values and keys.
+* Update to Gradle 2.9
+
 ### 0.4.7 (13 Nov 2015)
 * Bugfixes for the RingBuffer and LruCache.
 
