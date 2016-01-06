@@ -1,3 +1,12 @@
+### 0.4.9 (06 Jan 2016)
+* Expose iteration APIs on primitive maps to avoid autoboxing.
+* Include generated classes in the source JAR.
+* Revert MemoryUsage wrapper for Unsafe to take out layer of indirection.
+* Add some missing Javadoc.
+* Added OneToOneRingBuffer implementation.
+* Update to Gradle 2.10.
+* Update to Checkstyle 6.14.1.
+
 ### 0.4.8 (26 Nov 2015)
 * Generate Long2ObjectHashMap
 * Added [Int|Long]2ObjectCache
