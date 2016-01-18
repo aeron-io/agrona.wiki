@@ -1,3 +1,11 @@
+### 0.4.10 (18 Jan 2016)
+* Update Checkstyle to add indentation checks and fix violations.
+* Fix regression of UnsafeBuffer using int for the off-heap address to be long again.
+* Remove capacity and mask fields from some maps to allow for better compiler optimisation of bounds checks.
+* Remove mask field from queues and calculate based on capacity to save a field load.
+* Swap equals order on contains(Object) methods of maps to allow for better compiler inlining.
+* Added toString() method to primitive2primitive maps.
+
 ### 0.4.9 (06 Jan 2016)
 * Expose iteration APIs on primitive maps to avoid autoboxing.
 * Include generated classes in the source JAR.
