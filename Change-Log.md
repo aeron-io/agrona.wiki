@@ -1,3 +1,10 @@
+### 0.4.11 (06 Feb 2016)
+* Improved efficiency of bounds checking on UnsafeBuffer.
+* Add equals(), hashCode(), and compareTo() methods to UnsafeBuffer.
+* Reduce memory footprint on primitive hash maps.
+* Improve hashCode() on Int2IntHashMap and Long2LongHashMap.
+* Fix missing Iterator reset on Int2IntHashMap and Long2LongHashMap.
+
 ### 0.4.10 (18 Jan 2016)
 * Update Checkstyle to add indentation checks and fix violations.
 * Fix regression of UnsafeBuffer using int for the off-heap address to be long again.
