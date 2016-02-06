@@ -2,6 +2,7 @@
 * Improved efficiency of bounds checking on UnsafeBuffer.
 * Add equals(), hashCode(), and compareTo() methods to UnsafeBuffer.
 * Reduce memory footprint on primitive hash maps.
+* Bugfix for unblocking ManyToOneRingBuffer at end of the buffer.
 * Improve hashCode() on Int2IntHashMap and Long2LongHashMap.
 * Fix missing Iterator reset on Int2IntHashMap and Long2LongHashMap.
 
