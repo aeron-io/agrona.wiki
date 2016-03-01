@@ -1,3 +1,11 @@
+### 0.4.12 (01 Mar 2016)
+* Added keys and type metadata to CountersManager.
+* Fix negative compounds keys on BiInt2ObjectMap.
+* Added native byte order string methods to direct buffers.
+* Added DistinctExceptionLog and friends.
+* Improve efficiency of bounds checks on direct buffers.
+* Update to Gradle 2.11
+
 ### 0.4.11 (06 Feb 2016)
 * Improved efficiency of bounds checking on UnsafeBuffer.
 * Add equals(), hashCode(), and compareTo() methods to UnsafeBuffer.
