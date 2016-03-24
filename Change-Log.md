@@ -1,77 +1,77 @@
 ### 0.4.13 (24 Mar 2016)
-* Improved ManyToOneConcurrentLinkedQueue to avoid GC Nepotism and promotion issues.
-* Migrate to org.agrona package structure.
+* Improved `ManyToOneConcurrentLinkedQueue` to avoid GC Nepotism and promotion issues.
+* Migrate from `uk.co.real_logic.agrona` to `org.agrona` package structure.
 * Group counters and related classes to the status package.
 * Update to Checkstyle 6.16.1
 * Update to Gradle 1.12
 
 ### 0.4.12 (01 Mar 2016)
-* Added keys and type metadata to CountersManager.
-* Fix negative compounds keys on BiInt2ObjectMap.
+* Added keys and type metadata to `CountersManager`.
+* Fix negative compounds keys on `BiInt2ObjectMap`.
 * Added native byte order string methods to direct buffers.
-* Added DistinctExceptionLog and friends.
+* Added `DistinctExceptionLog` and friends.
 * Improve efficiency of bounds checks on direct buffers.
 * Update to Gradle 2.11
 
 ### 0.4.11 (06 Feb 2016)
-* Improved efficiency of bounds checking on UnsafeBuffer.
-* Add equals(), hashCode(), and compareTo() methods to UnsafeBuffer.
+* Improved efficiency of bounds checking on `UnsafeBuffer`.
+* Add `equals()`, `hashCode()`, and `compareTo()` methods to `UnsafeBuffer`.
 * Reduce memory footprint on primitive hash maps.
-* Bugfix for unblocking ManyToOneRingBuffer at end of the buffer.
-* Improve hashCode() on Int2IntHashMap and Long2LongHashMap.
-* Fix missing Iterator reset on Int2IntHashMap and Long2LongHashMap.
+* Bugfix for unblocking `ManyToOneRingBuffer` at end of the buffer.
+* Improve `hashCode()` on `Int2IntHashMap` and `Long2LongHashMap`.
+* Fix missing Iterator reset on `Int2IntHashMap` and `Long2LongHashMap`.
 
 ### 0.4.10 (18 Jan 2016)
 * Update Checkstyle to add indentation checks and fix violations.
-* Fix regression of UnsafeBuffer using int for the off-heap address to be long again.
+* Fix regression of `UnsafeBuffer` using `int` for the off-heap address to be long again.
 * Remove capacity and mask fields from some maps to allow for better compiler optimisation of bounds checks.
 * Remove mask field from queues and calculate based on capacity to save a field load.
 * Swap equals order on contains(Object) methods of maps to allow for better compiler inlining.
-* Added toString() method to primitive2primitive maps.
+* Added `toString()` method to primitive2primitive maps.
 
 ### 0.4.9 (06 Jan 2016)
 * Expose iteration APIs on primitive maps to avoid autoboxing.
 * Include generated classes in the source JAR.
-* Revert MemoryUsage wrapper for Unsafe to take out layer of indirection.
+* Revert `MemoryUsage` wrapper for `Unsafe` to take out layer of indirection.
 * Add some missing Javadoc.
-* Added OneToOneRingBuffer implementation.
+* Added `OneToOneRingBuffer` implementation.
 * Update to Gradle 2.10.
 * Update to Checkstyle 6.14.1.
 
 ### 0.4.8 (26 Nov 2015)
-* Generate Long2ObjectHashMap
-* Added [Int|Long]2ObjectCache
+* Generate `Long2ObjectHashMap`
+* Added `[Int|Long]2ObjectCache`
 * Expand primitive map functionality for values and keys.
 * Update to Gradle 2.9
 
 ### 0.4.7 (13 Nov 2015)
-* Bugfixes for the RingBuffer and LruCache.
+* Bugfixes for the `RingBuffer` and `LruCache`.
 
 ### 0.4.6 (03 Nov 2015)
-* RingBuffer can be unblocked when the producer dies.
-* Expose positions counters from RingBuffer for tracking.
+* `RingBuffe` can be unblocked when the producer dies.
+* Expose positions counters from `RingBuffer` for tracking.
 * Growable primitive Sets.
-* InputStream and OutputStream wrappers for direct buffers.
+* `InputStream` and `OutputStream` wrappers for direct buffers.
 * Free up space in queues as they are drained.
-* Improve CompositeAgent error handling and allow arbitrary number of agents.
+* Improve` CompositeAgent` error handling and allow arbitrary number of agents.
 * Update to Gradle 2.8 and Checkstyle 6.11.2.
 
 ### 0.4.5 (14 Oct 2015)
 * Performance improvements to FIFO structures
-* Allow for better inlining of UnsafeBuffer bounds check.
+* Allow for better inlining of `UnsafeBuffer` bounds check.
 
 ### 0.4.4 (25 Sep 2015)
 * Performance improvements for iteration of hash maps.
 * Reduced clustering in hash maps.
-* Improved performance of bounds checks on UnsafeBuffer.
+* Improved performance of bounds checks on `UnsafeBuffer`.
 * Fix race conditions in rapidly cycling the lifecycle of AgentRunners in tests.
 * Update to Grade 2.7.
 
 ### 0.4.3 (26 Aug 2015)
-* Added ManyToManyConcurrentArrayQueue and ManyToOneConcurrentLinkedQueue.
+* Added `ManyToManyConcurrentArrayQueue` and `ManyToOneConcurrentLinkedQueue`.
 * Off-heap buffer for storing records.
 * Fix bug with primitive maps size method.
-* Added NioSelectedKeySet.
+* Added `NioSelectedKeySet`.
 
 ### 0.4.2 (27 Jul 2015)
 * Improved Javadoc.
@@ -83,8 +83,8 @@
 
 ### 0.4 (09 Jul 2015)
 * Removed unused classes.
-* Added EpochClock.
-* Added LruCache.
+* Added `EpochClock`.
+* Added `LruCache`.
 * Fixed Counter reset bug on allocation.
 * Update to Gradle 2.4.
 
@@ -94,7 +94,7 @@
 * Bugfix for Broadcast Buffer.
 
 ### 0.3 (18 Mar 2015)
-* Idle strategies and AgentRunner.
+* Idle strategies and `AgentRunner`.
 * Hash Sets.
 * Source expander.
 
