@@ -1,3 +1,10 @@
+### 0.4.13 (24 Mar 2016)
+* Improved ManyToOneConcurrentLinkedQueue to avoid GC Nepotism and promotion issues.
+* Migrate to org.agrona package structure.
+* Group counters and related classes to the status package.
+* Update to Checkstyle 6.16.1
+* Update to Gradle 1.12
+
 ### 0.4.12 (01 Mar 2016)
 * Added keys and type metadata to CountersManager.
 * Fix negative compounds keys on BiInt2ObjectMap.
