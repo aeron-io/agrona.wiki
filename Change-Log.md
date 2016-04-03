@@ -7,7 +7,7 @@
 
 ### 0.4.12 (01 Mar 2016)
 * Added keys and type metadata to `CountersManager`.
-* Fix negative compounds keys on `BiInt2ObjectMap`.
+* Fix for negative values in compound keys on `BiInt2ObjectMap`.
 * Added native byte order string methods to direct buffers.
 * Added `DistinctExceptionLog` and friends.
 * Improve efficiency of bounds checks on direct buffers.
