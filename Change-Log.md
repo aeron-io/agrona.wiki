@@ -1,3 +1,9 @@
+### 0.5.0 (22 Apr 2016)
+* `ExpandableArrayBuffer` and `ExpandableDirectBufferOutputSteam` so [SBE](https://github.com/real-logic/simple-binary-encoding) can write messages when the length is not known upfront.
+* `ThreadHints.onSpinWait()` and apply it to `IdleStrategy`s.
+* Primitive specialised `replace()` methods on primitive keyed maps.
+* Update to Checkstyle 6.17.
+
 ### 0.4.13 (24 Mar 2016)
 * Improved `ManyToOneConcurrentLinkedQueue` to avoid GC Nepotism and promotion issues.
 * Migrate from `uk.co.real_logic.agrona` to `org.agrona` package structure.
