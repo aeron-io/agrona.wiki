@@ -1,3 +1,9 @@
+### 0.5.1 (23 May 2016)
+* Ability to allocate an aligned direct `ByteBuffer`.
+* Change loadFactor on maps from double to float thus saving 4 bytes per map.
+* Update to Gradle 2.13.
+* Update to Checkstyle 6.18.
+
 ### 0.5.0 (22 Apr 2016)
 * `ExpandableArrayBuffer` and `ExpandableDirectBufferOutputSteam` so [SBE](https://github.com/real-logic/simple-binary-encoding) can write messages when the length is not known upfront.
 * `ThreadHints.onSpinWait()` and apply it to `IdleStrategy`s.
