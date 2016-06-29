@@ -1,3 +1,11 @@
+### 0.5.2 (29 Jun 2016)
+* Add [SBE](https://github.com/real-logic/simple-binary-encoding) interfaces for flyweights.
+* Allow access to underlying `FileChannel` for `MappedResizableBuffer`.
+* Javadoc improvements.
+* Make `isEmpty()` consistent with `poll()` for queue behaviour.
+* Update to Gradle 2.14.
+* Update to Checkstyle 6.19.
+
 ### 0.5.1 (23 May 2016)
 * Ability to allocate an aligned direct `ByteBuffer`.
 * Change loadFactor on maps from double to float thus saving 4 bytes per map.
