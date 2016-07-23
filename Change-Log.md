@@ -1,6 +1,7 @@
 ### 0.5.2 (29 Jun 2016)
 * Add [SBE](https://github.com/real-logic/simple-binary-encoding) interfaces for flyweights.
 * Allow access to underlying `FileChannel` for `MappedResizableBuffer`.
+* Remove a layer of indirection for `Position`s and `AtomicCounter`s to reduce data dependent loads.
 * Javadoc improvements.
 * Make `isEmpty()` consistent with `poll()` for queue behaviour.
 * Update to Gradle 2.14.
