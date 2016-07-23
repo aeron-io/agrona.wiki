@@ -1,7 +1,12 @@
+### 0.5.3 (22 Jul 2016)
+* Support read-only `ByteBuffer`s with `UnsafeBuffer`.
+* Remove a layer of indirection for `Position`s and `AtomicCounter`s to reduce data dependent loads.
+* Perform upfront bounds checking for `Position`s and `AtomicCounter`s for increased performance.
+* Update to Checkstyle 7.0.
+
 ### 0.5.2 (29 Jun 2016)
 * Add [SBE](https://github.com/real-logic/simple-binary-encoding) interfaces for flyweights.
 * Allow access to underlying `FileChannel` for `MappedResizableBuffer`.
-* Remove a layer of indirection for `Position`s and `AtomicCounter`s to reduce data dependent loads.
 * Javadoc improvements.
 * Make `isEmpty()` consistent with `poll()` for queue behaviour.
 * Update to Gradle 2.14.
