@@ -1,3 +1,10 @@
+### 0.5.4 (24 Aug 2016)
+* Added controllable idle strategy.
+* Change `UnsafeBuffer.setMemory()` so it is more likely to call `memset()` for greater performance.
+* Expose the address adjustment from wrapping `ByteBuffer`s at offsets.
+* `ThreadFactor` support for starting Agents.
+* Upgrade to Gradle 2.14.1.
+
 ### 0.5.3 (22 Jul 2016)
 * Support read-only `ByteBuffer`s with `UnsafeBuffer`.
 * Remove a layer of indirection for `Position`s and `AtomicCounter`s to reduce data dependent loads.
