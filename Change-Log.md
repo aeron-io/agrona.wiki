@@ -1,3 +1,16 @@
+### 0.5.5 (15 Oct 2016)
+* `HighResolutionTimer` for for increasing resolution of sleep periods on Windows.
+* Make closing of `AtomicCounter`s and `Position`s idempotent.
+* Bugfix for reading DistinctErrorLong with incorrect label offset.
+* Significant performance improvements on consume side of OneToOneRingBuffer.
+* ObjectHashSet for open addressing sets of object references.
+* Support `remove()` on hash set iterators.
+* Added `computeIfAbsent()` to primitive maps.
+* Array backed lists of long and int to avoid boxing.
+* Deprecate `TimerWheel` and migrated it to [here...](https://github.com/Spikhalskiy/hashed-wheel-timer)
+* Upgrade to Checkstyle 7.1.2.
+* Upgrade to Gradle 3.1.
+
 ### 0.5.4 (24 Aug 2016)
 * Added controllable idle strategy.
 * Change `UnsafeBuffer.setMemory()` so it is more likely to call `memset()` for greater performance.
