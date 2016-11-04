@@ -1,3 +1,9 @@
+### 0.5.5 (13 Nov 2016)
+* Use primitive typed methods in `CountersManager` to avoid boxing.
+* Add `pop()` methods to `IntArrayList` and `LongArrayList`.
+* Upgrade to Mockito 2.2.9.
+* Upgrade to Checkstyle 7.2.
+
 ### 0.5.5 (15 Oct 2016)
 * `HighResolutionTimer` for for increasing resolution of sleep periods on Windows.
 * Make closing of `AtomicCounter`s and `Position`s idempotent.
