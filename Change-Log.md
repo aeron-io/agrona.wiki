@@ -1,4 +1,11 @@
-### 0.5.5 (13 Nov 2016)
+### 0.9.0 (17 Nov 2016)
+* Only report errors in `AgentRunner` when it is running.
+* Added Gradle OSGi plugin.
+* Upgrade to sevntu-checks 1.21.1.
+* Upgrade to Mockito 2.2.16.
+* Upgrade to Gradle 3.2.
+
+### 0.5.5 (03 Nov 2016)
 * Use primitive typed methods in `CountersManager` to avoid boxing.
 * Add `popX()` and `pushX` methods to `IntArrayList` and `LongArrayList`.
 * Upgrade to Mockito 2.2.9.
