@@ -1,3 +1,15 @@
+### 0.9.1 (20 Dec 2016)
+* Provide more efficient set based operations on `Set`s when used with the same type. 
+* Notify `Agent` role name when timeout on awaiting shutdown to help debugging.
+* Added `ShutdownSignalBarrier` that response to SIGINT and SIGTERM.
+* Allow signal barriers to created on a different thread and be programmaticly signalled.
+* Better handle overflow when lists reach maximum size.
+* Grow primitive array lists based on golden ratio for better storage reclamation.
+* Upgrade to Checkstyle 7.3.
+* Upgrade to sevntu-checks 1.22.0.
+* Upgrade to Mockito 2.2.29.
+* Upgrade to Gradle 3.2.1.
+
 ### 0.9.0 (17 Nov 2016)
 * Only report errors in `AgentRunner` when it is running.
 * Added Gradle OSGi plugin.
