@@ -1,3 +1,18 @@
+### 0.9.2 (23 Jan 2017)
+* Change artifact output from Agrona to agrona because some build systems have issues with case.
+* Improve performance of string methods on direct buffers.
+* Add primitive counter maps.
+* Bug fix primitive to primitive maps when the `missingValue` is used as a key.
+* Add ASCII codec methods to direct buffers.
+* Fix `isEmpty()` on multi-producer queues.
+* Remove explicit dependency of com.sun.media for those who do not use the `HighResolutionTimer`.
+* More efficient implementation of `equals()` and `hashCode()` on primitive array lists.
+* More lenient and correct implementation of `equals()` and `hashCode()` in hash sets. 
+* Upgrade to Mockito 2.6.8.
+* Upgrade to Checkstyle 7.4.
+* Upgrade to sevntu-checks 1.23.0.
+* Upgrade to Gradle 3.3.
+
 ### 0.9.1 (20 Dec 2016)
 * Provide more efficient set based operations on `Set`s when used with the same type. 
 * Notify `Agent` role name when timeout on awaiting shutdown to help debugging.
