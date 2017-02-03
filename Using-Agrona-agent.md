@@ -10,8 +10,8 @@ In order to track these unaligned accesses down, Agrona agent was introduced (as
 
 ## Adding the agent from the command line
 
-You only need to add `-javagent:agrona-agent-0.9.3.jar` to your command line.
-The agent requires [Byte Buddy](http://bytebuddy.net/) to work properly, if you don't have it in your classpath, you can use `agrona-agent-0.9.3-all.jar` instead: Byte Buddy is already packaged with it.
+You only need to add `-javagent:agrona-agent-<version>.jar` to your command line.
+The agent requires [Byte Buddy](http://bytebuddy.net/) to work properly, if you don't have it in your classpath, you can use `agrona-agent-<version>-all.jar` instead: Byte Buddy is already packaged with it.
 
 
 
