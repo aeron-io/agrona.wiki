@@ -7,12 +7,10 @@ Some CPU architectures do even not support unaligned accesses at all, and if the
 In order to track these unaligned accesses down, Agrona agent was introduced (as of v0.9.3). Using this agent will redefine ```UnsafeBuffer``` and ```ExpandableArrayBuffer``` and let them throw a BufferAlignmentException whenever they have to do an unaligned access. *These additional checks can have a performance overhead* and the main use cases for the agent are debugging and unit testing.
 
 
-
 ## Adding the agent from the command line
 
 You only need to add `-javagent:agrona-agent-<version>.jar` to your command line.
 The agent requires [Byte Buddy](http://bytebuddy.net/) to work properly, if you don't have it in your classpath, you can use `agrona-agent-<version>-all.jar` instead: Byte Buddy is already packaged with it.
-
 
 
 ## Adding the agent programmatically
