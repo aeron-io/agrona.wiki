@@ -18,6 +18,7 @@ The agent requires [Byte Buddy](http://bytebuddy.net/) to work properly, if you 
 ## Adding the agent programmatically
 
 For unit testing, you might want to include the agent directly from your code by adding this line of code:
+
 ``` java
-BufferAlignmentAgent.agentmain("", ByteBuddyAgent.install());
+    BufferAlignmentAgent.agentmain("", ByteBuddyAgent.install());
 ```
