@@ -1,6 +1,6 @@
 ### 0.9.3 (22 Feb 2017)
 * Fixed project code style violations.
-* Reworked primitive hash sets so they don't expose the missing value concept and allow all possible values and fix bug relating to collections containing the missing value.
+* Reworked primitive hash sets so they don't expose the missing value concept and allow all possible values and fix bug relating to collections containing the missing value. **Note:** This has caused an API change to the `IntHashSet` and `LongHashSet` constructors, ensure you check your arguments here.
 * Java [Agent](https://github.com/real-logic/Agrona/wiki/Using-Agrona-agent) for checking access alignment to direct buffers.
 * Upgrade to Checkstyle 7.5.1.
 * Upgrade to Byte Buddy 1.6.9.
