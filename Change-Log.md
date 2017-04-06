@@ -11,6 +11,7 @@
 * Add `equals()` and `hashCode()` methods to the collections.
 * Clarify Javadoc for `RingBuffer.read()`. Issue [#95](https://github.com/real-logic/Agrona/issues/95).
 * Fix missing 0xFF mask on `DirectBufferInputStream.read()`. PR [#94](https://github.com/real-logic/Agrona/pull/94).
+* Upgrade to Checkstyle 7.6.1.
 * Upgrade to sevntu-checks 1.23.1.
 * Upgrade to Mockito 2.7.21.
 * Upgrade to Byte Buddy 1.6.12.
