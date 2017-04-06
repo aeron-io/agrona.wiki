@@ -1,3 +1,21 @@
+### 0.9.4 (06 Mar 2017)
+* Fixed and improved the efficiency of bulk operations on collections with particular focus on `IntHashSet`.
+* Improve efficiency (x2) of the iterators on hashed collections.
+* Improve efficiency of `toString()` methods on collections.
+* Add an efficient copy constructor to `Int2ObjectHashMap`.
+* Change `Position` and `StatusIndicator` from interfaces to abstract classes to benefit from CHA (Class Hierarchy Analysis).
+* Added `ArrayListUtil`.
+* Reduce default load factor in hash based collections from 0.67 to 0.55 to help avoid clustering resulting from linear probing.
+* Update hash functions to better spread out a monotonic sequence of keys in collections.
+* Increase `AtomicCounter` label length from 124 to 380 bytes to allow for longer more descriptive labels.
+* Add `equals()` and `hashCode()` methods to the collections.
+* Clarify Javadoc for `RingBuffer.read()`. Issue [#95](https://github.com/real-logic/Agrona/issues/95).
+* Fix missing 0xFF mask on `DirectBufferInputStream.read()`. PR [#94](https://github.com/real-logic/Agrona/pull/94).
+* Upgrade to sevntu-checks 1.23.1.
+* Upgrade to Mockito 2.7.21.
+* Upgrade to Byte Buddy 1.6.12.
+* Upgrade to Gradle 3.4.1.
+
 ### 0.9.3 (22 Feb 2017)
 * Fixed project code style violations.
 * Reworked primitive hash sets so they don't expose the missing value concept and allow all possible values and fix bug relating to collections containing the missing value. **Note:** This has caused an API change to the `IntHashSet` and `LongHashSet` constructors, ensure you check your arguments here.
