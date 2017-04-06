@@ -1,4 +1,4 @@
-### 0.9.4 (06 Mar 2017)
+### 0.9.4 (06 Apr 2017)
 * Fixed and improved the efficiency of bulk operations on collections with particular focus on `IntHashSet`.
 * Improve efficiency (x2) of the iterators on hashed collections.
 * Improve efficiency of `toString()` methods on collections.
