@@ -1,3 +1,12 @@
+### 0.9.5 (12 Apr 2017)
+* Grow `ExpandableArrayBuffer` by the golden ratio rather than 2.
+* Add the ability to drain queues to a limit rather than completely.
+* Use platform specific new line message output.
+* Make `AgentRunner.close()` a bit more robust to startup race conditions.
+* Ensure the `missingValue` is reset when `IntHashSet.clear()` is called.
+* Upgrade to Mockito 2.7.22.
+* Upgrade to Gradle 3.5.
+
 ### 0.9.4 (06 Apr 2017)
 * Fixed and improved the efficiency of bulk operations on collections with particular focus on `IntHashSet`.
 * Improve efficiency (x2) of the iterators on hashed collections.
