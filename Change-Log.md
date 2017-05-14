@@ -1,3 +1,16 @@
+### 0.9.6 (14 May 2017)
+* Add `ExpandableDirectByteBuffer`.
+* Fix behaviour of `Int2IntHashMap` when being used via `Map<Integer, Integer>` interface.
+* Added `SleepingMillisIdleStrategy`.
+* Added `AgentInvoker`.
+* Provide a `NoOpLock` implementation to allow for the eliding of a `ReentrantLock`.
+* Improve performance when zeroing our a new or mapped file.
+* Reduce use of `String.format()`.
+* Make `AgentRunner.close()` more robust.
+* Use platform specific new lines for error messages.
+* Clear `missingValue` when `IntHashSet.clear()` is called.
+* Upgrade to Gradle 3.5.
+
 ### 0.9.5 (12 Apr 2017)
 * Grow `ExpandableArrayBuffer` by the golden ratio rather than 2.
 * Add the ability to drain queues to a limit rather than completely.
