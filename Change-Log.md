@@ -9,7 +9,7 @@
 * Make `AgentRunner.close()` more robust.
 * Use platform specific new lines for error messages.
 * Clear `missingValue` when `IntHashSet.clear()` is called.
-* Upgrade to Gradle 3.5.
+* Upgrade to Checkstyle 7.7.
 
 ### 0.9.5 (12 Apr 2017)
 * Grow `ExpandableArrayBuffer` by the golden ratio rather than 2.
@@ -18,6 +18,7 @@
 * Make `AgentRunner.close()` a bit more robust to startup race conditions.
 * Ensure the `missingValue` is reset when `IntHashSet.clear()` is called.
 * Upgrade to Mockito 2.7.22.
+* Upgrade to Gradle 3.5.
 
 ### 0.9.4 (06 Apr 2017)
 * Fixed and improved the efficiency of bulk operations on collections with particular focus on `IntHashSet`.
