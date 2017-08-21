@@ -1,3 +1,22 @@
+### 0.9.7 (21 Aug 2017)
+* Added `ConcurrentCountersManager` for threadsafe counters allocation and reclamation.
+* Restrict hash based collection to have a load factor in the range to 0.1 to 0.9.
+* Restrict the minimum capacity for Maps to be 8.
+* Ensure that get() complies with the `Map` contract of returning null if the element is missing, Issue #98.
+* Make the lifecycle consistent between `AgentRunner` and `AgentInvoker`.
+* `Agent` can now self terminate by throwing an `AgentTerminationException`.
+* Added `MutableInt` and `MutableLong`.
+* Ability to allocate a counter without string or lambda allocation.
+* Added `Agent.onStart()` hook for initialisation.
+* Added `CachedEpochClock` and `CachedNanoClock`.
+* Added `DynamicCompositeAgent` for runtime adding and removing of Agents into a composite.
+* Support other character sets than UTF-8 for the `CountersManager`.
+* Upgrade to ByteBuddy 1.6.14.
+* Upgrade to Mockito 2.8.47.
+* Upgrade to Checkstyle 8.1.
+* Upgrade to sevntu-checks:1.24.1.
+* Upgrade to Gradle 4.1.
+
 ### 0.9.6 (14 May 2017)
 * Add `ExpandableDirectByteBuffer`.
 * Fix behaviour of `Int2IntHashMap` when being used via `Map<Integer, Integer>` interface.
