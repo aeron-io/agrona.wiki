@@ -2,7 +2,7 @@
 * Added `ConcurrentCountersManager` for threadsafe counters allocation and reclamation.
 * Restrict hash based collection to have a load factor in the range to 0.1 to 0.9.
 * Restrict the minimum capacity for Maps to be 8.
-* Ensure that get() complies with the `Map` contract of returning null if the element is missing, Issue #98.
+* Ensure that get() complies with the `Map` contract of returning null if the element is missing, Issue [#98](https://github.com/real-logic/agrona/issues/98).
 * Make the lifecycle consistent between `AgentRunner` and `AgentInvoker`.
 * `Agent` can now self terminate by throwing an `AgentTerminationException`.
 * Added `MutableInt` and `MutableLong`.
