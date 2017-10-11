@@ -1,3 +1,12 @@
+### 0.9.8 (11 Oct 2017)
+* Collection types implement `Serializable`.
+* Change `BackoffIdleStrategy` to avoid false sharing on card table and adjacent objects.
+* Added `SystemUtil.loadPropertiesFiles()` to load a list of files, resources, URLs into System Properties.
+* Added `SystemUtil.isDebuggerAttached()` so that code such as timeouts can be adjusted.
+* Add `toString()` methods for direct buffer implementations. See issue [#106](https://github.com/real-logic/agrona/issues/106).
+* Upgrade to Byte Buddy 1.7.4.
+* Upgrade to Mockito 2.10.0.
+
 ### 0.9.7 (21 Aug 2017)
 * Added `ConcurrentCountersManager` for threadsafe counters allocation and reclamation.
 * Restrict hash based collection to have a load factor in the range to 0.1 to 0.9.
