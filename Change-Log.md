@@ -4,6 +4,7 @@
 * Added `SystemUtil.loadPropertiesFiles()` to load a list of files, resources, URLs into System Properties.
 * Added `SystemUtil.isDebuggerAttached()` so that code such as timeouts can be adjusted.
 * Add `toString()` methods for direct buffer implementations. See issue [#106](https://github.com/real-logic/agrona/issues/106).
+* Upgrade to Checkstyle 8.3.
 * Upgrade to Byte Buddy 1.7.4.
 * Upgrade to Mockito 2.10.0.
 
