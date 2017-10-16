@@ -1,3 +1,8 @@
+### 0.9.9 (16 Oct 2017)
+* Improve the performance of iterator setup in collections.
+* Add Object2IntHashMap.
+* Add `HighResolutionClock` and associated interfaces.
+
 ### 0.9.8 (11 Oct 2017)
 * Collection types implement `Serializable`.
 * Change `BackoffIdleStrategy` to avoid false sharing on card table and adjacent objects.
