@@ -1,3 +1,8 @@
+### 0.9.10 (01 Nov 2017)
+* Add new more efficient `DeadlineTimerWheel` implementation and remove old one.
+* Add the ability to parse size and time values with units from system properties.
+* Update to Mockito 2.11.0.
+
 ### 0.9.9 (16 Oct 2017)
 * Improve the performance of iterator setup in collections.
 * Add Object2IntHashMap.
