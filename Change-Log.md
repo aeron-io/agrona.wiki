@@ -1,3 +1,15 @@
+### 0.9.11 (15 Nov 2017)
+* Rework `DeadlineTimerWheel` to be more usable and efficient. API changes are breaking.
+* Apply cacheline padding to cached clocks to avoid false sharing.
+* Remove clearing of interrupted flag if agent thread is interrupted. PR [#112](https://github.com/real-logic/agrona/pull/112).
+* Raise the interrupted flag if the agent runner thread is interrupted in `AgentRunner.close()`. PR [#112](https://github.com/real-logic/agrona/pull/112).
+* Call `Agent.onClose()` if constructed even if a thread did not start via the `AgentRunner` to allow for cleanup.
+* Add support for querying the state of a counter and lingering counters to `CountersReader` and `CountersManager`.
+* Allow `AtomicCounter` to be publicly constructed and bring method names for increment inline with `AtomicBuffer`.
+* Upgrade to Byte Buddy 1.7.9.
+* Upgrade to Mockito 2.12.0.
+* Upgrade to Checkstyle 8.4.
+
 ### 0.9.10 (01 Nov 2017)
 * Add new more efficient `DeadlineTimerWheel` implementation and remove old one.
 * Add the ability to parse size and time values with units from system properties.
