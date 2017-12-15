@@ -1,3 +1,15 @@
+### 0.9.12 (15 Dec 2017)
+* Add methods to put and parse numbers in ASCII format with direct buffers. [PR #118](https://github.com/real-logic/agrona/pull/118).
+* Add methods to put a range of a `String` in ASCII into direct buffers.
+* Only allocate sub collections and iterators if used in hash map implementations.
+* Provide a flag to hash set construction so that they don't cache iterators. [PR #116](https://github.com/real-logic/agrona/pull/116).
+* Rework `DeadlineTimerWheel` API to have consistent naming and don't advance the wheel until a tick is consumed.
+* Remove `IOException` for direct buffer stream wrapper signatures that cannot be thrown. [PR #113](https://github.com/real-logic/agrona/pull/113).
+* Upgrade to Mockito 2.13.0.
+* Upgrade to Checkstyle 8.5
+* Upgrade to JShadow 2.0.1.
+* Upgrade to Gradle 4.4.
+
 ### 0.9.11 (15 Nov 2017)
 * Rework `DeadlineTimerWheel` to be more usable and efficient. API changes are breaking.
 * Apply cacheline padding to cached clocks to avoid false sharing.
