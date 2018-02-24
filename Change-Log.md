@@ -1,3 +1,21 @@
+### 0.9.13 (23 Feb 2018)
+* Add `CountersReader.forEach` method that gives basic label information and the counter value.
+* Improve Agents error handling in aggressive shutdown scenarios.
+* Add SystemUtil.getPid().
+* Add `MarkFile` to indicate the presence of a running service with supporting meta information.
+* Add toString methods to idle strategies for debugging.
+* Fix bug with `IntArrayList.addAt()` method. PR [#125](https://github.com/real-logic/agrona/issues/123).
+* Change `CountersManager` to allow for a cool down period before a counter is reused.
+* Remove unnecessary throws clauses where APIs could do so.
+* Honour List equals and hash code implementations for primitive lists.
+* Improve collections iterators to be more compatible with standard collections and reduce footprint. Some of the changes are breaking as `IntIterator` has been replaced by inner classes.
+* Provide the ability to lookup a deadline for a given timer id on the `DeadlineTimerWheel`. Issue [#123](https://github.com/real-logic/agrona/issues/123).
+* Return a boolean to indicate if `DeadlineTimerWheel.cancelTimer()` was successful.
+* Make hash set equals and hash code methods compatible with HashSet. PR [#121](https://github.com/real-logic/agrona/pull/121) 
+* Upgrade to JShadow 2.0.2.
+* Upgrade to Checkstyle 8.8.
+* Upgrade to Gradle 4.5.1.
+
 ### 0.9.12 (15 Dec 2017)
 * Add methods to put and parse numbers in ASCII format with direct buffers. [PR #118](https://github.com/real-logic/agrona/pull/118).
 * Add methods to put a range of a `String` in ASCII into direct buffers.
@@ -5,7 +23,7 @@
 * Provide a flag to hash set construction so that they don't cache iterators. [PR #116](https://github.com/real-logic/agrona/pull/116).
 * Rework `DeadlineTimerWheel` API to have consistent naming and don't advance the wheel until a tick is consumed.
 * Remove `IOException` for direct buffer stream wrapper signatures that cannot be thrown. [PR #113](https://github.com/real-logic/agrona/pull/113).
-* Upgrade to Mockito 2.13.0.
+* Upgrade to Mockito 2.15.0.
 * Upgrade to Checkstyle 8.5
 * Upgrade to JShadow 2.0.1.
 * Upgrade to Gradle 4.4.
