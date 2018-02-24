@@ -1,7 +1,7 @@
 ### 0.9.13 (23 Feb 2018)
 * Add `CountersReader.forEach` method that gives basic label information and the counter value.
 * Improve Agents error handling in aggressive shutdown scenarios.
-* Add SystemUtil.getPid().
+* Add `SystemUtil.getPid()`.
 * Add `MarkFile` to indicate the presence of a running service with supporting meta information.
 * Add toString methods to idle strategies for debugging.
 * Fix bug with `IntArrayList.addAt()` method. PR [#125](https://github.com/real-logic/agrona/issues/123).
