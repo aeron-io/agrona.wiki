@@ -1,3 +1,6 @@
+### 0.9.14 (28 Feb 2018)
+* Improve error message for unaligned buffer access. PR [#130](https://github.com/real-logic/agrona/pull/130)
+
 ### 0.9.13 (23 Feb 2018)
 * Add `CountersReader.forEach` method that gives basic label information and the counter value.
 * Improve Agents error handling in aggressive shutdown scenarios.
