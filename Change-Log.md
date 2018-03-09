@@ -1,3 +1,7 @@
+### 0.9.15 (09 Mar 2018)
+* Add fast unordered remove methods to primitive arrays lists. PR [#135](https://github.com/real-logic/agrona/pull/135).
+* Make collections non final so they can be sub-classed. Issue [#133](https://github.com/real-logic/agrona/issues/133).
+
 ### 0.9.14 (28 Feb 2018)
 * Improve error message for unaligned buffer access. PR [#130](https://github.com/real-logic/agrona/pull/130)
 
