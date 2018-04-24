@@ -1,3 +1,16 @@
+### 0.9.16 (23 Apr 2018)
+* Remove dependency on sun.nio.ch.DirectBuffer for better Java 10 support.
+* Add `Object2ObjectHashMap` as an open addressing option for a cache friendly alternative to `HashMap`.
+* Provide option to allocate iterators and entries for maps for conformance.
+* Add Guava conformance test suite for maps/sets and fix compliance issues.
+* Add `AsciiEncoding.parseInt()` and `parseLong()` for parsing integer values from a `CharSequence` without allocation.
+* Include generated classes in the Javadoc.
+* Upgrade to Mockito 2.18.2.
+* Upgrade to ByteBuddy 1.8.5.
+* Upgrade to Checkstyle 8.9.
+* Upgrade to Gradle 4.6.
+* Upgrade to Shadow 2.0.3.
+
 ### 0.9.15 (09 Mar 2018)
 * Add fast unordered remove methods to primitive arrays lists. PR [#135](https://github.com/real-logic/agrona/pull/135).
 * Make collections non final so they can be sub-classed. Issue [#133](https://github.com/real-logic/agrona/issues/133).
