@@ -1,5 +1,6 @@
 ### 0.9.16 (23 Apr 2018)
-* Remove dependency on sun.nio.ch.DirectBuffer for better Java 10 support.
+* Remove dependency on `sun.nio.ch.DirectBuffer` for better Java 10 support.
+* Improve the construction efficiency of `ManyToManyConcurrentArrayQueue`.
 * Add `Object2ObjectHashMap` as an open addressing option for a cache friendly alternative to `HashMap`.
 * Provide option to allocate iterators and entries for maps for conformance.
 * Add Guava conformance test suite for maps/sets and fix compliance issues.
