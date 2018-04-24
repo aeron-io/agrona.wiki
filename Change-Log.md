@@ -6,7 +6,7 @@
 * Add Guava conformance test suite for maps/sets and fix compliance issues.
 * Add `AsciiEncoding.parseInt()` and `parseLong()` for parsing integer values from a `CharSequence` without allocation.
 * Include generated classes in the Javadoc.
-* Upgrade to Mockito 2.18.2.
+* Upgrade to Mockito 2.18.3.
 * Upgrade to ByteBuddy 1.8.5.
 * Upgrade to Checkstyle 8.9.
 * Upgrade to Gradle 4.6.
