@@ -1,3 +1,9 @@
+### 0.9.17 (29 Apr 2018)
+* Provide HMTL 5 version to javadoc under Java 10 to avoid warning and fix HTML tags.
+* Use `Constructor` for dynamically creating instances to avoid deprecated warning under Java 10.
+* Remove compile time dependency on `sun.nio.ch.FileChannelImpl` to support building under Java 10.
+* Upgrade to Gradle 4.7.
+
 ### 0.9.16 (23 Apr 2018)
 * Remove dependency on `sun.nio.ch.DirectBuffer` for better Java 10 support.
 * Improve the construction efficiency of `ManyToManyConcurrentArrayQueue`.
