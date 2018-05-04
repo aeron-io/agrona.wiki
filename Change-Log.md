@@ -1,3 +1,9 @@
+### 0.9.18 (04 May 2018)
+* Allow caller to control `AgentRunner.close()` timeout behaviour. [PR #141](https://github.com/real-logic/agrona/pull/141).
+* Handle race condition between `File.length()` and `FileChannel.size()` in mark files. [PR #140](https://github.com/real-logic/agrona/pull/140).
+* Upgrade to Shadow 2.0.4.
+* Upgrade to Checkstyle 8.10.
+
 ### 0.9.17 (29 Apr 2018)
 * Provide HMTL 5 version to javadoc under Java 10 to avoid warning and fix HTML tags.
 * Use `Constructor` for dynamically creating instances to avoid deprecated warning under Java 10.
