@@ -1,3 +1,12 @@
+### 0.9.19 (03 Jul 2018)
+* Add the ability to provide an expandable `MutableDirectBuffer` to `CopyBroadcastReceiver`.
+* Keep reference to underlying `ByteBuffer` in `AtomicCounter`, `UnsafeBufferPosition`, and `UnsafeBufferStatusIndicator`.
+* Fix `putBytes()` methods in `MappedResizeableBuffer`. [PR #144](https://github.com/real-logic/agrona/pull/144).
+* Resent thread interrupt flag in `SleepingMillisIdleStrategy`.
+* Upgrade to Byte Buddy 1.8.10.
+* Upgrade to Mockito 2.19.0.
+* Upgrade to Checkstyle 8.10.1.
+
 ### 0.9.18 (04 May 2018)
 * Allow caller to control `AgentRunner.close()` timeout behaviour. [PR #141](https://github.com/real-logic/agrona/pull/141).
 * Handle race condition between `File.length()` and `FileChannel.size()` in mark files. [PR #140](https://github.com/real-logic/agrona/pull/140).
