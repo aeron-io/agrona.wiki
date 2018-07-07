@@ -1,3 +1,10 @@
+### 0.9.20 (07 Jul 2018)
+* Remove the use of Unsafe from tests so that they no longer need to be forked.
+* Perform a single scan over existing errors in the `DistinctErrorLog` to reduce the significant allocation of walking stack traces.
+* Fix issue with putting `Integer.MIN_VALUE` rather than `Long.MIN_VALUE` into a buffer as ASCII for the `Long.MIN_VALUE`. [Issue #145](https://github.com/real-logic/agrona/issues/145).
+* Upgrade to Checkstyle 8.11.
+* Upgrade to Gradle 4.8.1.
+
 ### 0.9.19 (03 Jul 2018)
 * Add the ability to provide an expandable `MutableDirectBuffer` to `CopyBroadcastReceiver`.
 * Keep reference to underlying `ByteBuffer` in `AtomicCounter`, `UnsafeBufferPosition`, and `UnsafeBufferStatusIndicator`.
