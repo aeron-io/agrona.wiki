@@ -1,3 +1,11 @@
+### 0.9.21 (16 Jul 2018)
+* Provide a capacity method to all map types.
+* Improve efficiency of rehash as maps grow.
+* Null out keys in maps that have an object reference for key to avoid memory leak on removal.
+* Upgrade to Mockito 2.19.1.
+* Upgrade to Byte Buddy 1.8.13.
+* Upgrade to guava-testlib 23.5.
+
 ### 0.9.20 (07 Jul 2018)
 * Remove the use of `sun.misc.Unsafe` from tests so that they no longer need to be forked.
 * Perform a single scan over existing errors in the `DistinctErrorLog` to reduce the significant allocation of walking stack traces.
