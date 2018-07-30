@@ -1,3 +1,12 @@
+### 0.9.22 (30 Jul 2018)
+* Added `ErrorLogReader.hasErrors()`.
+* If no active timers, then advance `currentTick` on poll if necessary. Add `DeadlineTimerWheel.resetStartTime()` method support.
+* Override write and flush methods on `DirectBufferOutputStream` to remove the unneeded `IOException`.
+* Correct resulting offset set in bounds check when writing into a `DirectBufferOutputStream`. [Issue #150](https://github.com/real-logic/agrona/issues/150).
+* Add `References` helper method that can be intrinsified. [PR #149](https://github.com/real-logic/agrona/pull/149).
+* Upgrade to Gradle 4.9.
+* Upgrade to Mockito 2.20.1.
+
 ### 0.9.21 (16 Jul 2018)
 * Provide a capacity method to all map types.
 * Improve efficiency of rehash as maps grow.
