@@ -1,3 +1,12 @@
+### 0.9.23 (18 Aug 2018)
+* Add support for maps with null values. [PR #154](https://github.com/real-logic/agrona/pull/154).
+* Fix memory leak with calling remove on entries iterator on maps keyed by object.
+* Fix issue with RingBuffers so they can work in big endian CPUs.
+* Upgrade to guava-testlib 25.1.
+* Upgrade to Checkstyle 8.12.
+* Upgrade to Byte Buddy 1.8.15.
+* Upgrade to Mockito 2.21.0.
+
 ### 0.9.22 (30 Jul 2018)
 * Added `ErrorLogReader.hasErrors()`.
 * If no active timers, then advance `currentTick` on poll if necessary. Add `DeadlineTimerWheel.resetStartTime()` method support.
