@@ -1,3 +1,10 @@
+### 0.9.24 (12 Sep 2018)
+* Avoid starvation of later Agents when `DynamicCompositeAgent` is used and one throws an exception.
+* Fix so the source compiles under Java 11.
+* Upgrade to Byte Buddy 1.8.21.
+* Upgrade to Mockito 2.22.0.
+* Upgrade to Gradle 4.10.
+
 ### 0.9.23 (18 Aug 2018)
 * Add support for maps with null values. [PR #154](https://github.com/real-logic/agrona/pull/154).
 * Fix memory leak with calling remove on entries iterator on maps keyed by object.
