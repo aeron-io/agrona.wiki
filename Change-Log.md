@@ -1,3 +1,10 @@
+### 0.9.25 (05 Oct 2018)
+* Simplified `BitUtil.align` which may give a small performance gain.
+* Improve construction and expansion performance of `Object2ObjectHashMap` and `ObjectHashSet`.
+* Add build to Travis.
+* Upgrade to Shadow 4.0.0.
+* Upgrade to Gradle 4.10.1.
+
 ### 0.9.24 (12 Sep 2018)
 * Avoid starvation of later Agents when `DynamicCompositeAgent` is used and one throws an exception.
 * Fix so the source compiles under Java 11.
