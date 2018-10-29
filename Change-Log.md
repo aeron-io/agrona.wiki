@@ -1,3 +1,11 @@
+### 0.9.26 (29 Oct 2018)
+* This release is the first to support building and running on Java 11.
+* Provide access to common SBE methods in flyweight interfaces in a consistent manner.
+* Add a matrix of Java 8 and 11 builds for OpenJDK and Oracle JDK on Travis.
+* Make iterators and collections within maps public so that iteration can occur on the primitive types without down-casting.
+* Update to Mockito 2.23.0.
+* Update to Byte Buddy 1.9.0.
+
 ### 0.9.25 (05 Oct 2018)
 * Simplified `BitUtil.align` which may give a small performance gain.
 * Improve construction and expansion performance of `Object2ObjectHashMap` and `ObjectHashSet`.
