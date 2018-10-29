@@ -3,6 +3,7 @@
 * Provide access to common SBE methods in flyweight interfaces in a consistent manner.
 * Add a matrix of Java 8 and 11 builds for OpenJDK and Oracle JDK on Travis.
 * Make iterators and collections within maps public so that iteration can occur on the primitive types without down-casting.
+* Upgrade to Checkstyle 8.14.
 * Update to Mockito 2.23.0.
 * Update to Byte Buddy 1.9.0.
 
