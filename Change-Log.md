@@ -1,3 +1,11 @@
+### 0.9.27 (25 Nov 2018)
+* Cache PID so it is only looked up once.
+* Check if wrapping the same buffer in direct buffers to avoid the GC write barrier where possible.
+* Added `AsciiSequenceView` for windowing over a `DirectBuffer` to read it as a sequence of ASCII characters.
+* Upgrade to Shadow 4.0.3.
+* Update to Mockito 2.23.4.
+* Update to Byte Buddy 1.9.3.
+
 ### 0.9.26 (29 Oct 2018)
 * This release is the first to support building and running on Java 11.
 * Provide access to common SBE methods in flyweight interfaces in a consistent manner.
