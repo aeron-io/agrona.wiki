@@ -1,3 +1,9 @@
+### 0.9.28 (16 Dec 2018)
+* Warnings clean up in code base.
+* Upgrade to Checkstyle 8.15.
+* Upgrade to Guava testlib-27.0.1.
+* Upgrade to Gradle 4.10.3.
+
 ### 0.9.27 (25 Nov 2018)
 * Cache PID so it is only looked up once.
 * Check if wrapping the same buffer in direct buffers to avoid the GC write barrier where possible.
