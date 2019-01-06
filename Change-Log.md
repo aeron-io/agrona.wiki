@@ -1,3 +1,8 @@
+### 0.9.29 (06 Jan 2019)
+* On interrupt call the close failed action handler in 'AgentRunner'.
+* Fix issue with unblocking a full ring buffer. [Issue #160](https://github.com/real-logic/agrona/issues/160).
+* Upgrade to Checkstyle 8.16.
+
 ### 0.9.28 (16 Dec 2018)
 * Warnings clean up in code base.
 * Upgrade to Checkstyle 8.15.
