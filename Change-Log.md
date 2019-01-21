@@ -1,3 +1,9 @@
+### 0.9.30 (21 Jan 2019)
+* Allow multiple `ShutdownSignalBarrier`s to be registered in the same JVM.
+* Add `toString` method to bi int/long maps.
+* Initialise `BroadcastReceiver` to latest position so that catch up is O(1).
+* Upgrade to Shadow 4.0.4.
+
 ### 0.9.29 (06 Jan 2019)
 * On interrupt call the close failed action handler in 'AgentRunner'.
 * Fix issue with unblocking a full ring buffer. [Issue #160](https://github.com/real-logic/agrona/issues/160).
