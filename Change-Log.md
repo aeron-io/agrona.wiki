@@ -1,3 +1,10 @@
+### 0.9.31 (30 Jan 2019)
+* Fix issue with merging properties from files into system properties. [Issue #164](https://github.com/real-logic/agrona/pull/164).
+* Add support for ASCII encoding natural numbers into direct buffers. [PR #163](https://github.com/real-logic/agrona/pull/163).
+* Update Javadoc on use of direct buffers to reflect usage from a state perspective. [Issue #161](https://github.com/real-logic/agrona/issues/161).
+* Add `SystemUtil.threadDump()` to allow for the programmatic triggering of a JVM thread dump.
+* Upgrade to Checkstyle 8.17.
+
 ### 0.9.30 (21 Jan 2019)
 * Allow multiple `ShutdownSignalBarrier`s to be registered in the same JVM.
 * Add `toString` method to bi int/long maps.
