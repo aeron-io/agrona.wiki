@@ -1,3 +1,8 @@
+### 0.9.32 (05 Feb 2019)
+* Add `Automatic-Module-Name` to help enable modular programs to use Agrona.
+* Upgrade to Mockito 2.24.0.
+* Upgrade to Byte Buddy 1.9.7.
+
 ### 0.9.31 (30 Jan 2019)
 * Fix issue with merging properties from files into system properties. [Issue #164](https://github.com/real-logic/agrona/pull/164).
 * Add support for ASCII encoding natural numbers into direct buffers. [PR #163](https://github.com/real-logic/agrona/pull/163).
