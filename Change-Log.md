@@ -1,3 +1,8 @@
+### 0.9.33 (16 Feb 2019)
+* Be more specific about synchronizing on latches in `ShutdownSignalBarrier`. [PR #167](https://github.com/real-logic/agrona/pull/167).
+* Add `SemanticVersion` for composing semantic version levels into an `int`.
+* Add ability to disable array printing on direct buffers during debugging via a system property. [PR #166](https://github.com/real-logic/agrona/pull/166).
+
 ### 0.9.32 (05 Feb 2019)
 * Add `Automatic-Module-Name` to help enable modular programs to use Agrona.
 * Upgrade to Mockito 2.24.0.
