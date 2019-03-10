@@ -1,3 +1,14 @@
+### 0.9.34 (10 Mar 2019)
+* Capture scale of unknown reference size when compressed oops are used.
+* Avoid reloading of fields in concurrent data structures when intermixed with volatile loads for improved performance.
+* Provide `SystemUtil.tmpDirName()`.
+* Enable the setting of mapping mode on `MappedResizableBuffer` so mappings can be read-only. [Issue #168](https://github.com/real-logic/agrona/issues/168).
+* Improve `SemanticVerision` class with `toString()` method and allow a 0 patch version.
+* Upgrade to Mockito 2.25.0.
+* Upgrade to Checkstyle 8.18.
+* Upgrade to Gradle 5.2.1 and remove support for OSGI as it is now deprecated.
+* Upgrade to Shadow 5.0.0.
+
 ### 0.9.33 (16 Feb 2019)
 * Be more specific about synchronizing on latches in `ShutdownSignalBarrier`. [PR #167](https://github.com/real-logic/agrona/pull/167).
 * Add `SemanticVersion` for composing semantic version levels into an `int`.
