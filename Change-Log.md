@@ -1,4 +1,5 @@
 ### 0.9.34 (10 Mar 2019)
+* Include links in generated Javadoc.
 * Capture scale of unknown reference size when compressed oops are used.
 * Avoid reloading of fields in concurrent data structures when intermixed with volatile loads for improved performance.
 * Provide `SystemUtil.tmpDirName()`.
