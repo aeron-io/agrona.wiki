@@ -1,3 +1,12 @@
+### 0.9.35 (28 Mar 2019)
+* Reduce Java 11 module warnings.
+* Change `HighResolutionTimer` hack to use a more Java 11 friendly approach and allow faster operation on Windows.
+* Add the ability to apply mapping mode when mapping files.
+* Fix Javadoc links so they use HTTPS and work with openjdk and Java 11.
+* Upgrade Checkstyle DTD and checkstyle method Javadoc.
+* Upgrade to Mockito 2.25.1.
+* Upgrade to Gradle 5.3.1.
+
 ### 0.9.34 (10 Mar 2019)
 * Include links in generated Javadoc.
 * Capture scale of unknown reference size when compressed oops are used.
