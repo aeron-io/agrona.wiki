@@ -1,3 +1,15 @@
+### 1.0.0 (03 May 2019)
+* Remove usage of `Unsafe` from cached clocks.
+* Add accessors for `AsciiViewSequence` to make it more useful. [PR #169](https://github.com/real-logic/agrona/pull/170).
+* Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/real-logic/agrona/pull/170).
+* Grow backing array for `TransportPoller` but golden ratio to be more GC friendly.
+* Add constructors for initialising `AtomicLongPosition` in tests.
+* Improve Javadoc.
+* Upgrade to io.freefair.javadoc-links 3.2.1.
+* Upgrade to Checkstyle 8.20.
+* Upgrade to Mockito 2.27.0.
+* Upgrade to Gradle 5.4.1.
+
 ### 0.9.35 (28 Mar 2019)
 * Reduce Java 11 module warnings.
 * Change `HighResolutionTimer` hack to use a more Java 11 friendly approach and allow faster operation on Windows.
