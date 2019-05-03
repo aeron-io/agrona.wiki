@@ -2,7 +2,7 @@
 * Remove usage of `Unsafe` from cached clocks.
 * Add accessors for `AsciiViewSequence` to make it more useful. [PR #169](https://github.com/real-logic/agrona/pull/170).
 * Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/real-logic/agrona/pull/170).
-* Grow backing array for `TransportPoller` but golden ratio to be more GC friendly.
+* Grow backing array for `TransportPoller` by golden ratio to be more GC friendly.
 * Add constructors for initialising `AtomicLongPosition` in tests.
 * Improve Javadoc.
 * Upgrade to io.freefair.javadoc-links 3.2.1.
