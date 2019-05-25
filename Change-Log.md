@@ -1,7 +1,14 @@
+### 1.0.1 (25 May 2019)
+* Javadoc improvements.
+* Use a specific exception to indicate number format exceptions in ASCII. [PR #171](https://github.com/real-logic/agrona/pull/171).
+* Fix bug with inverted logic which meant `HighResolutionTimer` did not enable correctly.
+* Upgrade to javadoc-links 3.6.4 to allow for building offline.
+* Upgrade to hamcrest 2.1.
+
 ### 1.0.0 (03 May 2019)
 * Remove usage of `Unsafe` from cached clocks.
-* Add accessors for `AsciiViewSequence` to make it more useful. [PR #169](https://github.com/real-logic/agrona/pull/170).
-* Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/real-logic/agrona/pull/170).
+* Add accessors for `AsciiViewSequence` to make it more useful. [PR #170](https://github.com/real-logic/agrona/pull/170).
+* Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/real-logic/agrona/pull/169).
 * Grow backing array for `TransportPoller` by golden ratio to be more GC friendly.
 * Add constructors for initialising `AtomicLongPosition` in tests.
 * Improve Javadoc.
