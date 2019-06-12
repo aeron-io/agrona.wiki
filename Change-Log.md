@@ -1,7 +1,7 @@
 ### 1.0.2 (12 Jun 2019)
 * Improve bounds checks on direct buffers.
 * Add ability to append an ASCII string from direct buffers to an `Appendable` without allocation. 
-* Add ability to close a list of Closables. [PR #174](https://github.com/real-logic/agrona/pull/174).
+* Add ability to close a list or var args of Closeables. [PR #174](https://github.com/real-logic/agrona/pull/174).
 * Upgrade to Mockito 2.28.2.
 * Upgrade to Checkstyle 8.21.
 * Upgrade to javadoc-links 3.6.6.
