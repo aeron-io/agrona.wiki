@@ -1,3 +1,12 @@
+### 1.0.3 (12 Jul 2019)
+* Reduce allocation for closeAll operations.
+* Correct generic type check for put on `Object2Object` maps.
+* Use shifts rather than divide operations where appropriate to reduce startup costs.
+* Upgrade to Shadow 5.1.0.
+* Upgrade to Checkstyle 8.22.
+* Upgrade to guava-testlib 28.0-jre.
+* Upgrade to javadoc-links 3.7.5.
+
 ### 1.0.2 (12 Jun 2019)
 * Improve bounds checks on direct buffers.
 * Add ability to append an ASCII string from direct buffers to an `Appendable` without allocation. 
