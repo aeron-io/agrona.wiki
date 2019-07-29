@@ -1,3 +1,6 @@
+### 1.0.5 (29 Jul 2019)
+* Fix missing public constructors for `ExpandableRingBuffer`.
+
 ### 1.0.4 (29 Jul 2019)
 * Fix `IntArrayList.hashCode()` method to be compatible with `List.hashCode()`.
 * Add `IntArrayQueue` to store a FIFO list of primitives without boxing.
