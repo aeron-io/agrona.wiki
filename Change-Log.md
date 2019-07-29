@@ -1,3 +1,14 @@
+### 1.0.4 (29 Jul 2019)
+* Fix `IntArrayList.hashCode()` method to be compatible with `List.hashCode()`.
+* Add `IntArrayQueue` to store a FIFO list of primitives without boxing.
+* Add `ExpandableRingBuffer` to support the temporary storage of messages in a FIFO manner.
+* Add OSGi manifest headers to JAR. [PR #176](https://github.com/real-logic/agrona/pull/176).
+* Add missing Javadoc.
+* Update licence references to https and an a contributing page.
+* Upgrade to Checkstyle 8.23.
+* Upgrade to javadoc-links 3.8.1.
+* Upgrade to Gradle 5.5.1.
+
 ### 1.0.3 (12 Jul 2019)
 * Reduce allocation for closeAll operations.
 * Correct generic type check for put on `Object2Object` maps.
