@@ -1,3 +1,8 @@
+### 1.0.6 (31 Jul 2019)
+* Improvements to `DeadlineTimerWheel` which include ability to clear, set current tick time, support a greater time range and performance improvements by reducing indirection.
+* Fix`IntArrayQueue` so the tail wraps correctly when interleaved poll and offer operations.
+* Throw exception when parsing invalid numbers rather than return zero with `AsciiEncoding`. [Issue #178](https://github.com/real-logic/agrona/issues/178).
+
 ### 1.0.5 (29 Jul 2019)
 * Fix missing public constructors for `ExpandableRingBuffer`.
 
