@@ -1,3 +1,10 @@
+### 1.0.7 (12 Aug 2019)
+* Add long variants of `BitUtil.isPowerOfTwo()` and `BitUtil.findNextPositivePowerOfTwo()`.
+* Change tick resolution in `DeadlineTimerWheel` to be a `long` rather than `int` to allow for time unit to be in nanoseconds with tick resolution to be in seconds.
+* Correct implementation of CollectionUtil.validatePositivePowerOfTwo(). [Issue #179](https://github.com/real-logic/agrona/issues/179).
+* Don't update error counters in agent runners and invokers when not running to closed to avoid segfaults.
+* Upgrade to javadoc-links 3.8.2.
+
 ### 1.0.6 (31 Jul 2019)
 * Improvements to `DeadlineTimerWheel` which include ability to clear, set current tick time, support a greater time range and performance improvements by reducing indirection.
 * Fix `IntArrayQueue` so the tail wraps correctly when poll and offer operations are interleaved.
