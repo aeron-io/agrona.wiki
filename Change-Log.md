@@ -1,5 +1,5 @@
 ### 1.0.8 (04 Oct 2019)
-* Provide singleton instances for NoOpLock and stateless idle strategies to save on allocation.
+* Provide singleton instances for `NoOpLock` and stateless idle strategies to save on allocation.
 * Open files as read only when mapping as read only. [PR #185](https://github.com/real-logic/agrona/pull/185).
 * Allow partial reset of `NioSelectedKeySet` so that some items may be later retried. [PR #183](https://github.com/real-logic/agrona/pull/183).
 * Allow wrapping of arrays less then minimum default length for primitive array lists. [Issue #182](https://github.com/real-logic/agrona/issues/182).
