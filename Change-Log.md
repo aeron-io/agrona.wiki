@@ -1,3 +1,11 @@
+### 1.0.8 (25 Oct 2019)
+* Improve javadoc for `HighPrecisionClock`.
+* Reduce the amount of false sharing padding on concurrent data structures to save on memory footprint.
+* Implement `AutoClosable` for `LoggingErrorHandler` so it can be closed to help avoid seg faults with unmapped files.
+* Upgrade to javadoc-links 4.1.3.
+* Upgrade to Checkstyle 8.25.
+* Upgrade to Gradle 5.6.3.
+
 ### 1.0.8 (04 Oct 2019)
 * Provide singleton instances for `NoOpLock` and stateless idle strategies to save on allocation.
 * Open files as read only when mapping as read only. [PR #185](https://github.com/real-logic/agrona/pull/185).
