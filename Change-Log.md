@@ -1,4 +1,7 @@
-### 1.0.8 (25 Oct 2019)
+### 1.0.10 (31 Oct 2019)
+* Don't expand `ExpandableRingBuffer` when space to the end is insufficient but sufficient space remains after padding and wrapping. [PR #187](https://github.com/real-logic/agrona/pull/187).
+
+### 1.0.9 (25 Oct 2019)
 * Improve javadoc for `HighPrecisionClock`.
 * Reduce the amount of false sharing padding on concurrent data structures to save on memory footprint.
 * Implement `AutoClosable` for `LoggingErrorHandler` so it can be closed to help avoid seg faults with unmapped files.
