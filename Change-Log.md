@@ -1,3 +1,7 @@
+### 1.0.11 (06 ov 2019)
+* Add the ability to update a counter label on the `AtomicCounter` API for the owning user.
+* Provide unboxed implementation of `setValue` on primitive map iterators.
+
 ### 1.0.10 (31 Oct 2019)
 * Don't expand `ExpandableRingBuffer` when space to the end is insufficient but sufficient space remains after padding and wrapping. [PR #187](https://github.com/real-logic/agrona/pull/187).
 
