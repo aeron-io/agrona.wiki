@@ -1,4 +1,4 @@
-### 1.0.11 (18 Nov 2019)
+### 1.1.0 (18 Nov 2019)
 * Allow for buffer reference being null in `AsciiSequenceView`. [PR #190](https://github.com/real-logic/agrona/pull/190).
 * Add `DelegatingErrorHandler`.
 * Add method to advance a cached clock.
