@@ -1,4 +1,17 @@
-### 1.0.11 (06 ov 2019)
+### 1.0.11 (18 Nov 2019)
+* Allow for buffer reference being null in `AsciiSequenceView`. [PR #190](https://github.com/real-logic/agrona/pull/190).
+* Add `DelegatingErrorHandler`.
+* Add method to advance a cached clock.
+* Provide the ability to add a suffix to a counter label after allocation.
+* Provide singleton versions of clocks.
+* Allow for better inlining on direct buffer implementations.
+* Upgrade to javadoc-links 4.1.4.
+* Upgrade to Hamcrest 2.2.
+* Upgrade to Checkstyle 8.26.
+* Upgrade to ByteBuddy 1.10.2.
+* Upgrade to Shadow 5.2.0.
+
+### 1.0.11 (06 Nov 2019)
 * Add the ability to update a counter label on the `AtomicCounter` API for the owning user.
 * Provide unboxed implementation of `setValue` on primitive map iterators.
 
