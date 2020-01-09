@@ -1,3 +1,16 @@
+### 1.2.0 (09 Jan 2020)
+* Fix concurrency issue with enabling and disabling `HighResolutionTimer`.
+* Add `isLinux` and `isWindows` to `SystemUtil`.
+* Refinements to alignment checking agent.
+* Move CI to GitHub Actions.
+* Upgrade to JUnit 5.6.0-RC1.
+* Update to Guava TestLib 28.2-jre.
+* Upgrade to Checkstyle 8.28.
+* Upgrade to Mockito 3.2.4.
+* Upgrade Gradle 6.0.1.
+* Upgrade to ByteBuddy 1.10.5.
+* Upgrade to javadoc-links 4.1.6.
+
 ### 1.1.0 (18 Nov 2019)
 * Allow for buffer reference being null in `AsciiSequenceView`. [PR #190](https://github.com/real-logic/agrona/pull/190).
 * Add `DelegatingErrorHandler`.
