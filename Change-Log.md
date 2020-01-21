@@ -1,3 +1,11 @@
+### 1.3.0 (21 Jan 2020)
+* Add `RingBuffer.tryClaim` implementations for zero copy semantics when encoding into ring buffers. [PR #199](https://github.com/real-logic/agrona/pull/199).
+* Allow for configurable `Charset` when encoding exceptions in `DistinctErrorLog`.
+* Don't read underlying buffer in `AtomicCounter` implementations for `toString()` when closed to help avoid segfaults.
+* Expand the methods in `MutableInteger` and `MutableLong` to be better single-threaded substitutes for `AtomicInteger` and `AtomicLong`. [PR #198](https://github.com/real-logic/agrona/pull/198).
+* Filter dependencies from agent shadow POM.
+* Upgrade to JUnit 5.6.0.
+
 ### 1.2.0 (09 Jan 2020)
 * Fix concurrency issue with enabling and disabling `HighResolutionTimer`.
 * Add `isLinux` and `isWindows` to `SystemUtil`.
