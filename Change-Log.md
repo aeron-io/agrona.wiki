@@ -1,3 +1,16 @@
+### 1.4.0 (26 Feb 2020)
+* Check for thread interrupt in `AgentRunner` after idling so agent can be closed immediately.
+* Add the ability to close a `CountedErrorHandler`.
+* Add `BufferUtil.free(ByteBuffer)` to free direct `ByteBuffer`s. [PR #205](https://github.com/real-logic/agrona/pull/205).
+* Migrate from Gradle `maven` to `maven-publish`.
+* Allow Maps with a cached iterator to work when calling `toArray` on entries. [PR #202](https://github.com/real-logic/agrona/pull/202).
+* Allow `CloseHelper` to work on expanded type range from `List` to `Collection` of `Closable`.
+* Upgrade to Gradle 6.2.1.
+* Upgrade to Versions 0.28.0.
+* Upgrade to Mockito 3.3.0.
+* Upgrade to BND 5.0.0.
+* Upgrade to JMH 1.23.
+
 ### 1.3.0 (21 Jan 2020)
 * Add `RingBuffer.tryClaim` implementations for zero copy semantics when encoding into ring buffers. [PR #199](https://github.com/real-logic/agrona/pull/199).
 * Allow for configurable `Charset` when encoding exceptions in `DistinctErrorLog`.
