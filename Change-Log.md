@@ -1,3 +1,12 @@
+### 1.4.1 (28 Mar 2020)
+* Supporting building and running on Java 14.
+* Add `decrement()` and `decrementOrdered()` methods to `AtomicCounter`.
+* Add `Thread.onSpinWait()` when retrying in `ManyToManyConcurrentArrayQueue` `offer` and `poll`.
+* Upgrade to Gradle 6.3.
+* Upgrade to BND 5.0.1.
+* Upgrade to JUnit 5.6.1.
+* Upgrade to Mockito 3.3.3.
+
 ### 1.4.0 (26 Feb 2020)
 * Check for thread interrupt in `AgentRunner` after idling so agent can be closed immediately.
 * Add the ability to close a `CountedErrorHandler`.
