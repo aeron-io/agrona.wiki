@@ -1,3 +1,17 @@
+### 1.5.0 (21 May 2020)
+* Fix warning message when closing `AgentRunner`.
+* Add ability to update counter metadata key. [PR #209](https://github.com/real-logic/agrona/pull/209).
+* Add `alias` for each `IdleStrategy`.
+* Add `CountersReader.getCounterTypeId(int)`.
+* Change false sharing protection to be forwards compatible with Java 15 class layout.
+* `OffsetEpochNanoClock` as an allocation free alternative `EpochNanoClock`. [PR #206](https://github.com/real-logic/agrona/pull/206).
+* Improve performance of `forEach` and iterators on collections.
+* Have array backed direct buffer not print their content in `toString()` methods.
+* Upgrade to JUnit 5.6.2.
+* Upgrade to javadoc-links 5.1.0.
+* Upgrade to ByteBuddy 10.10.0.
+* Upgrade to Gradle 5.6.1.
+
 ### 1.4.1 (28 Mar 2020)
 * Supporting building and running on Java 14.
 * Add `decrement()` and `decrementOrdered()` methods to `AtomicCounter`.
