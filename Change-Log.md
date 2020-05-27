@@ -1,3 +1,6 @@
+### 1.5.1 (27 May 2020)
+* Fix race conditions with queues for `size`, `isEmpty`, and `peek` methods.
+
 ### 1.5.0 (21 May 2020)
 * Fix warning message when closing `AgentRunner`.
 * Add ability to update counter metadata key. [PR #209](https://github.com/real-logic/agrona/pull/209).
