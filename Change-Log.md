@@ -10,7 +10,7 @@
 * Upgrade to JUnit 5.6.2.
 * Upgrade to javadoc-links 5.1.0.
 * Upgrade to ByteBuddy 10.10.0.
-* Upgrade to Gradle 5.6.1.
+* Upgrade to Gradle 6.4.1.
 
 ### 1.4.1 (28 Mar 2020)
 * Supporting building and running on Java 14.
