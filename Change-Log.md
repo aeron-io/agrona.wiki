@@ -1,3 +1,12 @@
+### 1.6.0 (07 Jul 2020)
+* Check for integer under and over flow when parsing numbers with `AsciiEncoding`.
+* Allow for wrapping zero length direct buffers at capacity. [Issue #211](https://github.com/real-logic/agrona/issues/211).
+* Upgrade to Shadow 6.0.0.
+* Upgrade to BND 5.1.1.
+* Upgrade to ByteBuddy 1.10.13.
+* Upgrade to Checkstyle 8.34.
+* Upgrade to Gradle 6.5.1.
+
 ### 1.5.1 (27 May 2020)
 * Fix race conditions with queues for `size`, `isEmpty`, and `peek` methods.
 
