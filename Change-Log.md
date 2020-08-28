@@ -1,3 +1,21 @@
+### 1.7.0 (28 Aug 2020)
+* Improve validation and bounds-checking when using counters.
+* Add registration id and owner id to counters.
+* Add javadoc to explain relaxed memory order semantics on queues. [Issue #216](https://github.com/real-logic/agrona/issues/216).
+* Return `this` for a fluent API with `AtomicCounter.appendToLabel`
+* Fix map capacity calculation. [Issue #215](https://github.com/real-logic/agrona/issues/215).
+* Unmap `MarkFile` in case of an exception.
+* Improving boundary case checking when parsing numbers in direct buffers.
+* Throw exceptions for parsing numbers with `AsciiEncoding` so it behaves like `Integer.parseInt`. [PR #214](https://github.com/real-logic/agrona/pull/214).
+* Change build script to help IDEA get the dependencies for generated code.
+* Upgrade to Gradle 6.6.1.
+* Upgrade to Mockito 3.5.7.
+* Upgrade to JMH 1.25.1.
+* Upgrade to ByteBuddy 1.10.14.
+* Upgrade to Checkstyle 8.35.
+* Upgrade to BND 5.1.2.
+* Upgrade to Versions 0.29.0.
+
 ### 1.6.0 (07 Jul 2020)
 * Check for integer under and over flow when parsing numbers with `AsciiEncoding`.
 * Allow for wrapping zero length direct buffers at capacity. [Issue #211](https://github.com/real-logic/agrona/issues/211).
