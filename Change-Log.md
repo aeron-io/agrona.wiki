@@ -1,3 +1,11 @@
+### 1.7.1 (06 Sep 2020)
+* Fix memory ordering semantics for late joining a broadcast buffer.
+* Catch `Throwable` rather than `RuntimeException` in composite Agents to be consistent with invokers and runners.
+* Upgrade to Versions 0.30.0.
+* Upgrade to Checkstyle 8.36.
+* Upgrade to JMH 1.25.2.
+* Upgrade to Mockito 3.5.10.
+
 ### 1.7.0 (28 Aug 2020)
 * Improve validation and bounds-checking when using counters.
 * Add registration id and owner id to counters.
