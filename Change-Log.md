@@ -1,3 +1,9 @@
+### 1.7.2 (18 Sep 2020)
+* Fix issue with how direct buffers expand when initial length is set to be 0 or 1.
+* Improve javadoc for `ArrayUtil` and `DeadlineTimerWheel`.
+* Upgrade to JUnit 5.7.0.
+* Upgrade to Version 0.33.0.
+
 ### 1.7.1 (06 Sep 2020)
 * Fix memory ordering semantics for late joining a broadcast buffer.
 * Catch `Throwable` rather than `RuntimeException` in composite Agents to be consistent with invokers and runners.
