@@ -1,3 +1,13 @@
+### 1.8.0 (07 Oct 2020)
+* Resolved issues with collection classes which implement `Serializable`. [Issue #223](https://github.com/real-logic/agrona/issues/223).
+* Improve javadoc and clean up warnings on Java 15 build.
+* Use `ProcessHandle` to get PID when Java 9+.
+* Add Java 15 to build matrix.
+* Add `MessageDecoderFlyweight.appendTo(StringBuilder)` to interface. [PR #220](https://github.com/real-logic/agrona/pull/220).
+* Upgrade to Shadow 6.1.0.
+* Upgrade to ByteBuddy 1.10.17.
+* Upgrade to Mockito 3.5.11.
+
 ### 1.7.2 (18 Sep 2020)
 * Fix issue with how direct buffers expand when initial length is set to be 0 or 1.
 * Improve javadoc for `ArrayUtil` and `DeadlineTimerWheel`.
