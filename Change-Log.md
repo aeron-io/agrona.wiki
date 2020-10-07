@@ -6,7 +6,7 @@
 * Add `MessageDecoderFlyweight.appendTo(StringBuilder)` to interface. [PR #220](https://github.com/real-logic/agrona/pull/220).
 * Upgrade to Shadow 6.1.0.
 * Upgrade to ByteBuddy 1.10.17.
-* Upgrade to Mockito 3.5.11.
+* Upgrade to Mockito 3.5.13.
 
 ### 1.7.2 (18 Sep 2020)
 * Fix issue with how direct buffers expand when initial length is set to be 0 or 1.
