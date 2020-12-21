@@ -1,3 +1,18 @@
+### 1.9.0 (21 Dec 2020)
+* Record errors as distinct in the `DistinctErrorLog` with unique messages.
+* Add controlled read methods to ring buffers. [Issue #227](https://github.com/real-logic/agrona/issues/227).
+* Provide the ability to control the order of precedence when loading system properties. [Issue #226](https://github.com/real-logic/agrona/issues/226).
+* Add Java 16 EA to build matrix.
+* Upgrade to Gauva tests 30.1-jre.
+* Upgrade to JUnit 4.13.1 for vintage engine.
+* Upgrade to Checkstyle 8.38.
+* Upgrade to ByteBuddy 1.10.18.
+* Upgrade to Versions 0.36.0.
+* Upgrade to Mockito 3.6.28.
+* Upgrade to JMH 1.27.
+* Upgrade to Checkstyle 8.36.2.
+* Upgrade to Gradle 6.7.1.
+
 ### 1.8.0 (07 Oct 2020)
 * Resolved issues with collection classes which implement `Serializable`. [Issue #223](https://github.com/real-logic/agrona/issues/223).
 * Improve javadoc and clean up warnings on Java 15 build.
