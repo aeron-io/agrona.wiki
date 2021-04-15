@@ -1,3 +1,22 @@
+### 1.10.0 (15 Apr 2021)
+* Handle null error handler with `CloseHelper`.
+* Support `NioSelectedKeySet.contains` and `NioSelectedKeySet.remove` to be more efficient on Java 11+.
+* Add Java 17-ea to the build matrix.
+* Improve Javadoc.
+* Detect thread interrupt after an exception in `Agent.doWork`.
+* Fix race condition with `OffsetEpochNanoClock` used across threads. [PR #220](https://github.com/real-logic/agrona/pull/220).
+* Provide the ability to thread dump to a `StringBuilder`.
+* Add ability to query for number of remaining available counters in a `CountersManager`.
+* Upgrade to Guava testlib 30.1.1-jre.
+* Upgrade to Versions 0.38.0.
+* Upgrade to JMH 1.29.
+* Upgrade to BND 5.3.0.
+* Upgrade to JUnit 5.7.1.
+* Upgrade to ByteBuddy 1.10.22.
+* Upgrade to Checkstyle 8.39.
+* Upgrade to Mockito 3.9.0.
+* Upgrade to Gradle 6.8.3.
+
 ### 1.9.0 (21 Dec 2020)
 * Record errors as distinct in the `DistinctErrorLog` with unique messages.
 * Add controlled read methods to ring buffers. [Issue #227](https://github.com/real-logic/agrona/issues/227).
