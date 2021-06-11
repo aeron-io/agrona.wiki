@@ -1,3 +1,21 @@
+### 1.11.0 (11 Jun 2021)
+* Allow for `TransportPoller#ITERATION_THRESHOLD` to be set from system property.
+* Relocate shadowed ByteBuddy classes in fat JAR.
+* Improve the performance of writing `int` and `long` values as ASCII in buffers.
+* Add support for `@null` property values when reading system properties.
+* Improve hash function for hash based collection.
+* Reduce callstack when unmapping buffers.
+* Move read of clock to inside lock when creating a new entry in the distinct error log.
+* Verify counter is in allocated state when being freed.
+* Add lock-less implementation for distributed and concurrent unique id generation based on Twitter Snowflake algorithm.
+* Upgrade to Mockito 3.11.1.
+* Upgrade to Versions 0.39.0.
+* Upgrade to JUnit 5.7.2.
+* Upgrade to JMH 1.32.
+* Upgrade to ByteBuddy 1.11.2.
+* Upgrade to Shadow 7.0.0.
+* Upgrade to Gradle 7.0.2.
+
 ### 1.10.0 (15 Apr 2021)
 * Handle null error handler with `CloseHelper`.
 * Support `NioSelectedKeySet.contains` and `NioSelectedKeySet.remove` to be more efficient on Java 11+.
