@@ -1,3 +1,14 @@
+### 1.12.0 (04 Aug 2021)
+* Tidy up of spelling and grammar.
+* Fail the build if Gradle build file has warnings.
+* MutableDirectBuffer methods for putString accepting CharSequence. #240 
+* jcstress added. #237 
+* RingBuffer capacity validation and fixes. #239 
+* Windows added to the build matrix.
+* Upgraded to Gradle 7.1.1.
+* Upgraded to Mockito 3.11.2.
+* Upgraded to ByteBuddy 1.11.9.
+
 ### 1.11.0 (11 Jun 2021)
 * Allow for `TransportPoller#ITERATION_THRESHOLD` to be set from system property.
 * Relocate shadowed ByteBuddy classes in fat JAR.
