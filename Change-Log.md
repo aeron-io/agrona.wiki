@@ -1,7 +1,25 @@
+### 1.13.0 (17 Nov 2021)
+* Check for numeric overflow when parsing numbers in ASCII.
+* Fix bounds checks when writing numbers in ASCII to buffers.
+* Improve performance for the parsing and serialisation of ints and longs in ASCII in buffer implementations.
+* Add methods to SBE message interfaces for tracking buffer position limit.
+* Rethrow subclasses of `Error` from Agents so the JVM can handle them after logging.
+* Avoid static fields on `Unsafe` to better support Android.
+* Remove `final` declaration from `AsciiSequenceView`. [PR #242](https://github.com/real-logic/agrona/pull/242).
+* Upgrade to guava-testlib 31.0.1-jre.
+* Upgrade to Shadow 7.0.
+* Upgrade to BND 6.0.0.
+* Upgrade to Checkstyle 9.1.
+* Upgrade to JUnit 5.8.1.
+* Upgrade to JMH 1.33.
+* Upgrade to Mockito 4.0.0.
+* Upgrade ByteBuddy to 1.12.1.
+* Upgrade to Gradle 7.2.
+
 ### 1.12.0 (04 Aug 2021)
 * Tidy up of spelling and grammar.
 * Fail the build if Gradle build file has warnings.
-* MutableDirectBuffer methods for putString accepting CharSequence. #240 
+* `MutableDirectBuffer` methods for `putString` accepting `CharSequence`. #240 
 * jcstress added. #237 
 * RingBuffer capacity validation and fixes. #239 
 * Windows added to the build matrix.
