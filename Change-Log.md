@@ -7,7 +7,7 @@
 * Avoid static fields on `Unsafe` to better support Android.
 * Remove `final` declaration from `AsciiSequenceView`. [PR #242](https://github.com/real-logic/agrona/pull/242).
 * Upgrade to guava-testlib 31.0.1-jre.
-* Upgrade to Shadow 7.0.
+* Upgrade to Shadow 7.1.
 * Upgrade to BND 6.0.0.
 * Upgrade to Checkstyle 9.1.
 * Upgrade to JUnit 5.8.1.
