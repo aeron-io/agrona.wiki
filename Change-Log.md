@@ -1,3 +1,13 @@
+### 1.14.0 (23 Nov 2021)
+* Check for thread being interrupted after calling `ErrorHandler` in `AgentInvoker` and `AgentRunner` so they can stop running.
+* Remove 'Serializable' from collections. It was never implemented correctly.
+* Upgrade to Mockito 4.1.0.
+* Upgrade to ByteBuddy 1.12.2.
+* Upgrade to BND 6.1.0.
+
+### 1.13.1 (21 Nov 2021)
+* Fix a bug in `AsciiEncoding#digitCount(int)` and `AsciiEncoding#digitCount(long)` methods which resulted in wrong value being returned for 0 input, i.e. both methods now return 1 when zero is the input value. PR #251.
+
 ### 1.13.0 (17 Nov 2021)
 * Check for numeric overflow when parsing numbers in ASCII.
 * Fix bounds checks when writing numbers in ASCII to buffers.
