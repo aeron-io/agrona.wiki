@@ -1,3 +1,20 @@
+### 1.15.0 (15 Mar 2022)
+* Fix bug with buffer expansion with `putAsciiInt` / `putAsciiLong` methods. PR #252.
+* Add `MemoryAccess` for abstract access to memory fences.
+* Treat warnings as errors during build.
+* Hide JCStress output unless there is an error.
+* Upgrade to guava-testlib 31.1-jre.
+* Upgrade to BND 6.2.0.
+* Upgrade to Versions 0.42.0.
+* Upgrade to Shadow 7.1.2.
+* Upgrade to JMH 1.34.
+* Upgrade to Mockito 4.4.0.
+* Upgrade to ByteBuddy 1.12.7.
+* Upgrade to JCStress 0.15.
+* Upgrade to Checkstyle 9.3.
+* Upgrade to JUnit 5.8.2.
+* Upgrade to Gradle 4.7.1.
+
 ### 1.14.0 (23 Nov 2021)
 * Check for thread being interrupted after calling `ErrorHandler` in `AgentInvoker` and `AgentRunner` so they can stop running.
 * Remove 'Serializable' from collections. It was never implemented correctly.
