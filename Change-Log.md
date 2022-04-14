@@ -1,3 +1,10 @@
+### 1.15.1 (14 Apr 2022)
+* Check error buffer has sufficient capacity before initial access.
+* Fill memory mapped file with zeros outside try-with-resources block for channel so allocation can be freed sooner.
+* Upgrade to JMH 1.35.
+* Upgrade to ByteBuddy 1.12.9.
+* Upgrade to Gradle 7.4.2.
+
 ### 1.15.0 (15 Mar 2022)
 * Fix bug with buffer expansion with `putAsciiInt` / `putAsciiLong` methods. PR #252.
 * Add `MemoryAccess` for abstract access to memory fences.
