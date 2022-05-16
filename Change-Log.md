@@ -1,3 +1,8 @@
+### 1.15.2 (16 May 2022)
+* Improved error messages for Counters.
+* Perform equality checks using the keys/values stored in the map, i.e. add support for the asymmetric keys which can match on multiple types.
+  For an example see the `CharSequenceKey` from the test package.
+
 ### 1.15.1 (14 Apr 2022)
 * Check error buffer has sufficient capacity before initial access.
 * Fill memory mapped file with zeros outside try-with-resources block for channel so allocation can be freed sooner.
