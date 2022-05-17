@@ -2,6 +2,8 @@
 * Improved error messages for Counters.
 * Perform equality checks using the keys/values stored in the map, i.e. add support for the asymmetric keys which can match on multiple types.
   For an example see the `CharSequenceKey` from the test package.
+* Fix `MapEntry.getValue` to return current value after `setValue` was called.
+* Various fixes for `EntrySet/MapEntry` across different map implementations.
 
 ### 1.15.1 (14 Apr 2022)
 * Check error buffer has sufficient capacity before initial access.
