@@ -4,6 +4,7 @@
 * Fix `Int2ObjectCache/Int2ObjectHashMap.containsValue()` to perform equality based on the value stored in the map.
 * Ensure that `Object2*HashMaps` and `ObjectHashSet` always check equality using the value in the map and not vice versa. PR #253.
 * Add primitive unboxed for-each methods to primitive maps. PR #254.
+* Fix race on `MarkFile.close` with unmapping files.
 * Upgrade to BND 6.3.1.
 * Upgrade to ByteBuddy 1.10.12.
 * Upgrade to Mockito 4.6.1.
