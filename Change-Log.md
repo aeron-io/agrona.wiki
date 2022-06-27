@@ -1,3 +1,13 @@
+### 1.16.0 (27 Jun 2022)
+* Add optimised versions of `compute` on maps. PR #259.
+* Add `Object2IntCounterMap`. PR #257.
+* Fix `Int2ObjectCache/Int2ObjectHashMap.containsValue()` to perform equality based on the value stored in the map.
+* Ensure that `Object2*HashMaps` and `ObjectHashSet` always check equality using the value in the map and not vice versa. PR #253.
+* Add primitive unboxed for-each methods to primitive maps. PR #254.
+* Upgrade to BND 6.3.1.
+* Upgrade to ByteBuddy 1.10.12.
+* Upgrade to Mockito 4.6.1.
+
 ### 1.15.2 (16 May 2022)
 * Improved error messages for Counters.
 * Perform equality checks using the keys/values stored in the map, i.e. add support for the asymmetric keys which can match on multiple types.
