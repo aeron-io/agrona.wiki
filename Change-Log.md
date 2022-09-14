@@ -1,3 +1,14 @@
+### 1.17.0 (14 Sep 2022)
+* Add `DynamicPackageOutputManager` so code generation can target multiple Java packages. PR #266.
+* Eliminate boxing operations on collections by providing non-boxing alternatives. PR #265.
+* Add `getOrDefault` non-boxing implementations to collections. PR #264.
+* Add Javadoc note about freeing of aligned buffers which have been split. Issue #263.
+* Fix for `Int2ObjectCache.get` can return unmatched value when full. Issue #262.
+* Upgrade to ByteBuddy 1.12.16.
+* Upgrade to Mockito 4.8.0.
+* Upgrade to JUnit 5.9.0.
+* Upgrade to Gradle 7.5.1.
+
 ### 1.16.0 (27 Jun 2022)
 * Add optimised versions of `compute` on maps. PR #259.
 * Add `Object2IntCounterMap`. PR #257.
