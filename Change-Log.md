@@ -1,3 +1,6 @@
+### 1.17.1 (14 Sep 2022)
+* Correct spelling of `DynamicPackageOutputManager`.
+
 ### 1.17.0 (14 Sep 2022)
 * Add `DynamicPackageOutputManager` so code generation can target multiple Java packages. PR #266.
 * Eliminate boxing operations on collections by providing non-boxing alternatives. PR #265.
