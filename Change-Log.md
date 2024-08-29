@@ -1,3 +1,68 @@
+### 1.19.2 (2023-09-01)
+* Add missing bounds check to `AbstractMutableDirectBuffer#getInt(int, java.nio.ByteOrder)` (#285) 
+* Upgrade to ByteBuddy 1.14.7.
+
+### 1.19.1 (2023-08-09)
+* Fix NPE in SigInt.java (#283)
+* Upgrade to JMH 1.37.
+* Upgrade to Guava TestLib 32.1.2-jre.
+* Upgrade to JUnit 5.10.0.
+
+### 1.19.0 (2023-07-19)
+* Update BiInt2ObjectMap to support null values and add methods to get close to feature parity with Java 8 collections.
+* Restore the original behavior around the signal handling by not delegating to the previously registered handler.
+* Add MarkFile method to handle the creation of link files.
+* Upgrade Versions to 0.47.0
+* Upgrade Guava to 32.1.1-jre
+* Update ByteBuddy to 1.14.5
+
+### 1.18.2 (2023-06-08)
+* Fix `IntHashSet#retainAll(IntHashSet)` and `IntHashSet#removeIfInt` which were skipping removal of some elements if the chain compaction moved them to the beginning of the array.
+* JDK 21-ea warning fixes.
+* Upgrade to ByteBuddy 1.14.4.
+* Upgrade to JUnit 5.9.3.
+* Upgrade to ASM 9.5 for JDK 21-ea support.
+* Upgrade to Shadow 8.1.1.
+* Upgrade to Gradle 8.1.1.
+
+### 1.17.2 (2023-06-08)
+* Fix `IntHashSet#retainAll(IntHashSet)` and `IntHashSet#removeIfInt` which were skipping removal of some elements if the chain compaction moved them to the beginning of the array.
+
+### 1.18.1 (2023-04-17)
+* Fix `AbstractMutableDirectBuffer#putStringAscii*` methods when invoked with the `null` value (i.e. null reference) in which case they were overwriting the first four bytes of the buffer by writing the zero length at the wrong offset.
+* Remove address alignment of the underlying native `ByteBuffer` from the `ExpandableDirectByteBuffer` class as this might break the existing code that does not handle the `wrapAdjustment()` properly.
+* Avoid allocation when returning an empty String from the  `AbstractMutableDirectBuffer#getString*` methods.
+
+### 1.18.0 (2023-03-29)
+- Add buffer alignment optimisations and checks (`STRICT_ALIGNMENT_CHECKS`). PR #267.
+- Add missing copy constructors on maps. PR #275.
+- Add implementation of `DataInput` interface that reads from DirectBuffer. PR #274.
+- Fix shut down signal barrier jvm signal not called. PR #271.
+- Add CodeQL workflow for GitHub code scanning. PR #268.
+- Allow `ExpandableDirectByteBuffer` to grow up to 2147483584 bytes, i.e. the last aligned value to which Alignment can be added without causing an overflow.
+- Add align methods for longs.
+- Make map/unmap by address work on JDK 20.
+- Rename `SystemUtil.isX86Arch` to `isX64Arch`.
+- Change algorithm for rehash so bounds check is done on loop level to help optimiser.
+- Eliminate int vs long comparison in `IoUtil.mapNewFile`.
+- Declare `NumberFormatException` on `Strings.parseIntOrDefault`.
+- Fix `ExpandableArrayBuffer` and `UnsafeBuffer` toString when using a raw array.
+- Add `CountersManager.toString`.
+- Fix `HighResolutionTimer` race conditions.
+- Exit early if the `DistinctErrorLog` buffer is full.
+- Invoke the `EpochClock.time` outside the synchronized block.
+- Fix `ExpandableArrayBuffer.checkLimit` regression, i.e. grow capacity if the limit exceeds current capacity.
+- Do not use 128 bytes as a minimum length when growing the buffer, i.e. allow smaller buffers to grow slower.
+- Upgrade to ByteBuddy 1.14.3.
+- Upgrade to JUnit 5.9.2
+- Upgrade to Mockito 4.11.0.
+- Upgrade to Gradle 7.6.
+- Upgrade JMH to 1.36.
+- Upgrade to versions plugin 0.46.0.
+- Upgrade to JCStress 0.16
+- Upgrade BND to 6.4.0
+- Add mockito-inline dependency.
+
 ### 1.17.1 (14 Sep 2022)
 * Correct spelling of `DynamicPackageOutputManager`.
 
