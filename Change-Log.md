@@ -1,11 +1,11 @@
 ### 1.23.0 (2024-08-23)
-## Breaking changes
+#### Breaking changes
 * **JDK 17 is required for compiling and running!**
 * Removed `NioSelectedKeySet` and the corresponding `TransportPoller.selectedKeySet` field.
 * Removed `MappedResizeableBuffer` class to avoid having to open an internal JDK module (i.e. `--add-opens java.base/sun.nio.ch=ALL-UNNAMED`).
 * Removed `RecordBuffer` class.
 
-## Changelog
+#### Changelog
 * [Java] Improved documentation for the BackoffIdleStrategy. #297
 * [Java] Resolve pid using `ProcessHandle.current().pid()`.
 * [Java] Use `Thread.onSpinWait()`.
