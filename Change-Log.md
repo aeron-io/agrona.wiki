@@ -9,6 +9,10 @@
 * `org.agrona.concurrent.SigIntBarrier` was removed. Use `org.agrona.concurrent.ShutdownSignalBarrier` instead.
 
 ### Changelog 
+* [Java] Added API to compute `CRC-32C` (`org.agrona.checksum.Crc32c`) and `CRC-32` (`org.agrona.checksum.Crc32`) checksums. 
+   
+  _**Note:** Requires `--add-opens java.base/java.util.zip=ALL-UNNAMED` JVM option at run time in order to use these classes._
+
 * [Java] stop allocating on addAll / removeAll on ObjectHashSet. (#308)
 * [Java] Run Mockito as Agent, i.e. fix the following warning.
 * [Doc] Remove reference to java 8 (#304)
