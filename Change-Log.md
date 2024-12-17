@@ -1,7 +1,8 @@
 # 2.0.0 (2024-12-17)
 ### Breaking changes
 * `org.agrona.UnsafeAccess` was removed. Use `org.agrona.UnsafeApi` instead.
-   **Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM options must be specified in order to use `org.agrona.UnsafeApi`
+  
+  _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM options must be specified in order to use `org.agrona.UnsafeApi`._
    
 * `org.agrona.concurrent.MemoryAccess` was removed. Use either the equivalent APIs provided by `org.agrona.UnsafeApi` or `java.lang.invoke.VarHandle`.
 
