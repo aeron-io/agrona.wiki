@@ -1,3 +1,11 @@
+# 2.0.1 (2025-01-14)
+* [Java] Deprecated ThreadHints. ([#312](https://github.com/real-logic/agrona/pull/312))
+* [Java] Adds a new convenience constructor to SleepingIdleStrategy. ([#310](https://github.com/real-logic/agrona/pull/310))
+* [Java] Improved ordering/atomic doc in AtomicBuffer. ([#309](https://github.com/real-logic/agrona/pull/309))
+* [Java] Upgrade to Mockito 5.15.2.
+* [Java] Upgrade to Checkstyle 10.21.1.
+* [CI] Add JDK 25-ea to the build matrix.
+
 # 2.0.0 (2024-12-17)
 ## Breaking changes
 * `org.agrona.UnsafeAccess` was removed. Use `org.agrona.UnsafeApi` instead.
