@@ -1,5 +1,5 @@
 # 2.0.0 (2024-12-17)
-### Breaking changes
+## Breaking changes
 * `org.agrona.UnsafeAccess` was removed. Use `org.agrona.UnsafeApi` instead.
   
   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to use `org.agrona.UnsafeApi`._
@@ -8,7 +8,7 @@
 
 * `org.agrona.concurrent.SigIntBarrier` was removed. Use `org.agrona.concurrent.ShutdownSignalBarrier` instead.
 
-### Changelog 
+## Changelog 
 * [Java] Added API to compute `CRC-32C` (`org.agrona.checksum.Crc32c`) and `CRC-32` (`org.agrona.checksum.Crc32`) checksums. 
    
   _**Note:** Requires `--add-opens java.base/java.util.zip=ALL-UNNAMED` JVM option at run time in order to use these classes._
@@ -34,13 +34,13 @@
 * [Java] Fix `Object2IntHashMap#merge` resizing the map while updating an existing key.
 
 # 1.23.0 (2024-08-23)
-### Breaking changes
+## Breaking changes
 * **JDK 17 is required for compiling and running!**
 * Removed `NioSelectedKeySet` and the corresponding `TransportPoller.selectedKeySet` field.
 * Removed `MappedResizeableBuffer` class to avoid having to open an internal JDK module (i.e. `--add-opens java.base/sun.nio.ch=ALL-UNNAMED`).
 * Removed `RecordBuffer` class.
 
-### Changelog
+## Changelog
 * [Java] Improved documentation for the BackoffIdleStrategy. #297
 * [Java] Resolve pid using `ProcessHandle.current().pid()`.
 * [Java] Use `Thread.onSpinWait()`.
