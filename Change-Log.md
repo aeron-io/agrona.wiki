@@ -1,7 +1,7 @@
 # 2.0.1 (2025-01-14)
-* [Java] Deprecated ThreadHints. ([#312](https://github.com/real-logic/agrona/pull/312))
-* [Java] Adds a new convenience constructor to SleepingIdleStrategy. ([#310](https://github.com/real-logic/agrona/pull/310))
-* [Java] Improved ordering/atomic doc in AtomicBuffer. ([#309](https://github.com/real-logic/agrona/pull/309))
+* [Java] Deprecated ThreadHints. ([#312](https://github.com/aeron-io/agrona/pull/312))
+* [Java] Adds a new convenience constructor to SleepingIdleStrategy. ([#310](https://github.com/aeron-io/agrona/pull/310))
+* [Java] Improved ordering/atomic doc in AtomicBuffer. ([#309](https://github.com/aeron-io/agrona/pull/309))
 * [Java] Upgrade to Mockito 5.15.2.
 * [Java] Upgrade to Checkstyle 10.21.1.
 * [CI] Add JDK 25-ea to the build matrix.
@@ -244,7 +244,7 @@
 * Add methods to SBE message interfaces for tracking buffer position limit.
 * Rethrow subclasses of `Error` from Agents so the JVM can handle them after logging.
 * Avoid static fields on `Unsafe` to better support Android.
-* Remove `final` declaration from `AsciiSequenceView`. [PR #242](https://github.com/real-logic/agrona/pull/242).
+* Remove `final` declaration from `AsciiSequenceView`. [PR #242](https://github.com/aeron-io/agrona/pull/242).
 * Upgrade to guava-testlib 31.0.1-jre.
 * Upgrade to Shadow 7.1.
 * Upgrade to BND 6.0.0.
@@ -290,7 +290,7 @@
 * Add Java 17-ea to the build matrix.
 * Improve Javadoc.
 * Detect thread interrupt after an exception in `Agent.doWork`.
-* Fix race condition with `OffsetEpochNanoClock` used across threads. [PR #220](https://github.com/real-logic/agrona/pull/220).
+* Fix race condition with `OffsetEpochNanoClock` used across threads. [PR #220](https://github.com/aeron-io/agrona/pull/220).
 * Provide the ability to thread dump to a `StringBuilder`.
 * Add ability to query for number of remaining available counters in a `CountersManager`.
 * Upgrade to Guava testlib 30.1.1-jre.
@@ -305,8 +305,8 @@
 
 # 1.9.0 (21 Dec 2020)
 * Record errors as distinct in the `DistinctErrorLog` with unique messages.
-* Add controlled read methods to ring buffers. [Issue #227](https://github.com/real-logic/agrona/issues/227).
-* Provide the ability to control the order of precedence when loading system properties. [Issue #226](https://github.com/real-logic/agrona/issues/226).
+* Add controlled read methods to ring buffers. [Issue #227](https://github.com/aeron-io/agrona/issues/227).
+* Provide the ability to control the order of precedence when loading system properties. [Issue #226](https://github.com/aeron-io/agrona/issues/226).
 * Add Java 16 EA to build matrix.
 * Upgrade to Gauva tests 30.1-jre.
 * Upgrade to JUnit 4.13.1 for vintage engine.
@@ -319,11 +319,11 @@
 * Upgrade to Gradle 6.7.1.
 
 # 1.8.0 (07 Oct 2020)
-* Resolved issues with collection classes which implement `Serializable`. [Issue #223](https://github.com/real-logic/agrona/issues/223).
+* Resolved issues with collection classes which implement `Serializable`. [Issue #223](https://github.com/aeron-io/agrona/issues/223).
 * Improve javadoc and clean up warnings on Java 15 build.
 * Use `ProcessHandle` to get PID when Java 9+.
 * Add Java 15 to build matrix.
-* Add `MessageDecoderFlyweight.appendTo(StringBuilder)` to interface. [PR #220](https://github.com/real-logic/agrona/pull/220).
+* Add `MessageDecoderFlyweight.appendTo(StringBuilder)` to interface. [PR #220](https://github.com/aeron-io/agrona/pull/220).
 * Upgrade to Shadow 6.1.0.
 * Upgrade to ByteBuddy 1.10.17.
 * Upgrade to Mockito 3.5.13.
@@ -345,12 +345,12 @@
 # 1.7.0 (28 Aug 2020)
 * Improve validation and bounds-checking when using counters.
 * Add registration id and owner id to counters.
-* Add javadoc to explain relaxed memory order semantics on queues. [Issue #216](https://github.com/real-logic/agrona/issues/216).
+* Add javadoc to explain relaxed memory order semantics on queues. [Issue #216](https://github.com/aeron-io/agrona/issues/216).
 * Return `this` for a fluent API with `AtomicCounter.appendToLabel`
-* Fix map capacity calculation. [Issue #215](https://github.com/real-logic/agrona/issues/215).
+* Fix map capacity calculation. [Issue #215](https://github.com/aeron-io/agrona/issues/215).
 * Unmap `MarkFile` in case of an exception.
 * Improving boundary case checking when parsing numbers in direct buffers.
-* Throw exceptions for parsing numbers with `AsciiEncoding` so it behaves like `Integer.parseInt`. [PR #214](https://github.com/real-logic/agrona/pull/214).
+* Throw exceptions for parsing numbers with `AsciiEncoding` so it behaves like `Integer.parseInt`. [PR #214](https://github.com/aeron-io/agrona/pull/214).
 * Change build script to help IDEA get the dependencies for generated code.
 * Upgrade to Gradle 6.6.1.
 * Upgrade to Mockito 3.5.7.
@@ -362,7 +362,7 @@
 
 # 1.6.0 (07 Jul 2020)
 * Check for integer under and over flow when parsing numbers with `AsciiEncoding`.
-* Allow for wrapping zero length direct buffers at capacity. [Issue #211](https://github.com/real-logic/agrona/issues/211).
+* Allow for wrapping zero length direct buffers at capacity. [Issue #211](https://github.com/aeron-io/agrona/issues/211).
 * Upgrade to Shadow 6.0.0.
 * Upgrade to BND 5.1.1.
 * Upgrade to ByteBuddy 1.10.13.
@@ -374,11 +374,11 @@
 
 # 1.5.0 (21 May 2020)
 * Fix warning message when closing `AgentRunner`.
-* Add ability to update counter metadata key. [PR #209](https://github.com/real-logic/agrona/pull/209).
+* Add ability to update counter metadata key. [PR #209](https://github.com/aeron-io/agrona/pull/209).
 * Add `alias` for each `IdleStrategy`.
 * Add `CountersReader.getCounterTypeId(int)`.
 * Change false sharing protection to be forwards compatible with Java 15 class layout.
-* `OffsetEpochNanoClock` as an allocation free alternative `EpochNanoClock`. [PR #206](https://github.com/real-logic/agrona/pull/206).
+* `OffsetEpochNanoClock` as an allocation free alternative `EpochNanoClock`. [PR #206](https://github.com/aeron-io/agrona/pull/206).
 * Improve performance of `forEach` and iterators on collections.
 * Have array backed direct buffer not print their content in `toString()` methods.
 * Upgrade to JUnit 5.6.2.
@@ -398,9 +398,9 @@
 # 1.4.0 (26 Feb 2020)
 * Check for thread interrupt in `AgentRunner` after idling so agent can be closed immediately.
 * Add the ability to close a `CountedErrorHandler`.
-* Add `BufferUtil.free(ByteBuffer)` to free direct `ByteBuffer`s. [PR #205](https://github.com/real-logic/agrona/pull/205).
+* Add `BufferUtil.free(ByteBuffer)` to free direct `ByteBuffer`s. [PR #205](https://github.com/aeron-io/agrona/pull/205).
 * Migrate from Gradle `maven` to `maven-publish`.
-* Allow Maps with a cached iterator to work when calling `toArray` on entries. [PR #202](https://github.com/real-logic/agrona/pull/202).
+* Allow Maps with a cached iterator to work when calling `toArray` on entries. [PR #202](https://github.com/aeron-io/agrona/pull/202).
 * Allow `CloseHelper` to work on expanded type range from `List` to `Collection` of `Closable`.
 * Upgrade to Gradle 6.2.1.
 * Upgrade to Versions 0.28.0.
@@ -409,10 +409,10 @@
 * Upgrade to JMH 1.23.
 
 # 1.3.0 (21 Jan 2020)
-* Add `RingBuffer.tryClaim` implementations for zero copy semantics when encoding into ring buffers. [PR #199](https://github.com/real-logic/agrona/pull/199).
+* Add `RingBuffer.tryClaim` implementations for zero copy semantics when encoding into ring buffers. [PR #199](https://github.com/aeron-io/agrona/pull/199).
 * Allow for configurable `Charset` when encoding exceptions in `DistinctErrorLog`.
 * Don't read underlying buffer in `AtomicCounter` implementations for `toString()` when closed to help avoid segfaults.
-* Expand the methods in `MutableInteger` and `MutableLong` to be better single-threaded substitutes for `AtomicInteger` and `AtomicLong`. [PR #198](https://github.com/real-logic/agrona/pull/198).
+* Expand the methods in `MutableInteger` and `MutableLong` to be better single-threaded substitutes for `AtomicInteger` and `AtomicLong`. [PR #198](https://github.com/aeron-io/agrona/pull/198).
 * Filter dependencies from agent shadow POM.
 * Upgrade to JUnit 5.6.0.
 
@@ -430,7 +430,7 @@
 * Upgrade to javadoc-links 4.1.6.
 
 # 1.1.0 (18 Nov 2019)
-* Allow for buffer reference being null in `AsciiSequenceView`. [PR #190](https://github.com/real-logic/agrona/pull/190).
+* Allow for buffer reference being null in `AsciiSequenceView`. [PR #190](https://github.com/aeron-io/agrona/pull/190).
 * Add `DelegatingErrorHandler`.
 * Add method to advance a cached clock.
 * Provide the ability to add a suffix to a counter label after allocation.
@@ -447,7 +447,7 @@
 * Provide unboxed implementation of `setValue` on primitive map iterators.
 
 # 1.0.10 (31 Oct 2019)
-* Don't expand `ExpandableRingBuffer` when space to the end is insufficient but sufficient space remains after padding and wrapping. [PR #187](https://github.com/real-logic/agrona/pull/187).
+* Don't expand `ExpandableRingBuffer` when space to the end is insufficient but sufficient space remains after padding and wrapping. [PR #187](https://github.com/aeron-io/agrona/pull/187).
 
 # 1.0.9 (25 Oct 2019)
 * Improve javadoc for `HighPrecisionClock`.
@@ -459,9 +459,9 @@
 
 # 1.0.8 (04 Oct 2019)
 * Provide singleton instances for `NoOpLock` and stateless idle strategies to save on allocation.
-* Open files as read only when mapping as read only. [PR #185](https://github.com/real-logic/agrona/pull/185).
-* Allow partial reset of `NioSelectedKeySet` so that some items may be later retried. [PR #183](https://github.com/real-logic/agrona/pull/183).
-* Allow wrapping of arrays less then minimum default length for primitive array lists. [Issue #182](https://github.com/real-logic/agrona/issues/182).
+* Open files as read only when mapping as read only. [PR #185](https://github.com/aeron-io/agrona/pull/185).
+* Allow partial reset of `NioSelectedKeySet` so that some items may be later retried. [PR #183](https://github.com/aeron-io/agrona/pull/183).
+* Allow wrapping of arrays less then minimum default length for primitive array lists. [Issue #182](https://github.com/aeron-io/agrona/issues/182).
 * Zero out metadata for counters after use to avoid potential reuse issues.
 * Provide default constructors for idle strategies so they can be dynamically loaded more easily.
 * Upgrade to javadoc-links 4.1.2.
@@ -472,14 +472,14 @@
 # 1.0.7 (12 Aug 2019)
 * Add long variants of `BitUtil.isPowerOfTwo()` and `BitUtil.findNextPositivePowerOfTwo()`.
 * Change tick resolution in `DeadlineTimerWheel` to be a `long` rather than `int` to allow for time unit to be in nanoseconds with tick resolution to be in seconds.
-* Correct implementation of CollectionUtil.validatePositivePowerOfTwo(). [Issue #179](https://github.com/real-logic/agrona/issues/179).
+* Correct implementation of CollectionUtil.validatePositivePowerOfTwo(). [Issue #179](https://github.com/aeron-io/agrona/issues/179).
 * Don't update error counters in agent runners and invokers when not running to closed to avoid segfaults.
 * Upgrade to javadoc-links 3.8.2.
 
 # 1.0.6 (31 Jul 2019)
 * Improvements to `DeadlineTimerWheel` which include ability to clear, set current tick time, support a greater time range and performance improvements by reducing indirection.
 * Fix `IntArrayQueue` so the tail wraps correctly when poll and offer operations are interleaved.
-* Throw exception when parsing invalid numbers rather than return zero with `AsciiEncoding`. [Issue #178](https://github.com/real-logic/agrona/issues/178).
+* Throw exception when parsing invalid numbers rather than return zero with `AsciiEncoding`. [Issue #178](https://github.com/aeron-io/agrona/issues/178).
 
 # 1.0.5 (29 Jul 2019)
 * Fix missing public constructors for `ExpandableRingBuffer`.
@@ -488,7 +488,7 @@
 * Fix `IntArrayList.hashCode()` method to be compatible with `List.hashCode()`.
 * Add `IntArrayQueue` to store a FIFO list of primitives without boxing.
 * Add `ExpandableRingBuffer` to support the temporary storage of messages in a FIFO manner.
-* Add OSGi manifest headers to JAR. [PR #176](https://github.com/real-logic/agrona/pull/176).
+* Add OSGi manifest headers to JAR. [PR #176](https://github.com/aeron-io/agrona/pull/176).
 * Add missing Javadoc.
 * Update licence references to https and an a contributing page.
 * Upgrade to Checkstyle 8.23.
@@ -507,22 +507,22 @@
 # 1.0.2 (12 Jun 2019)
 * Improve bounds checks on direct buffers.
 * Add ability to append an ASCII string from direct buffers to an `Appendable` without allocation. 
-* Add ability to close a list or var args of Closeables. [PR #174](https://github.com/real-logic/agrona/pull/174).
+* Add ability to close a list or var args of Closeables. [PR #174](https://github.com/aeron-io/agrona/pull/174).
 * Upgrade to Mockito 2.28.2.
 * Upgrade to Checkstyle 8.21.
 * Upgrade to javadoc-links 3.6.6.
 
 # 1.0.1 (25 May 2019)
 * Javadoc improvements.
-* Use a specific exception to indicate number format exceptions in ASCII. [PR #171](https://github.com/real-logic/agrona/pull/171).
+* Use a specific exception to indicate number format exceptions in ASCII. [PR #171](https://github.com/aeron-io/agrona/pull/171).
 * Fix bug with inverted logic which meant `HighResolutionTimer` did not enable correctly.
 * Upgrade to javadoc-links 3.6.4 to allow for building offline.
 * Upgrade to hamcrest 2.1.
 
 # 1.0.0 (03 May 2019)
 * Remove usage of `Unsafe` from cached clocks.
-* Add accessors for `AsciiViewSequence` to make it more useful. [PR #170](https://github.com/real-logic/agrona/pull/170).
-* Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/real-logic/agrona/pull/169).
+* Add accessors for `AsciiViewSequence` to make it more useful. [PR #170](https://github.com/aeron-io/agrona/pull/170).
+* Add ability to pretty print binary buffers in ASCII. [PR #169](https://github.com/aeron-io/agrona/pull/169).
 * Grow backing array for `TransportPoller` by golden ratio to be more GC friendly.
 * Add constructors for initialising `AtomicLongPosition` in tests.
 * Improve Javadoc.
@@ -545,7 +545,7 @@
 * Capture scale of unknown reference size when compressed oops are used.
 * Avoid reloading of fields in concurrent data structures when intermixed with volatile loads for improved performance.
 * Provide `SystemUtil.tmpDirName()`.
-* Enable the setting of mapping mode on `MappedResizableBuffer` so mappings can be read-only. [Issue #168](https://github.com/real-logic/agrona/issues/168).
+* Enable the setting of mapping mode on `MappedResizableBuffer` so mappings can be read-only. [Issue #168](https://github.com/aeron-io/agrona/issues/168).
 * Improve `SemanticVerision` class with `toString()` method and allow a 0 patch version.
 * Upgrade to Mockito 2.25.0.
 * Upgrade to Checkstyle 8.18.
@@ -553,9 +553,9 @@
 * Upgrade to Shadow 5.0.0.
 
 # 0.9.33 (16 Feb 2019)
-* Be more specific about synchronizing on latches in `ShutdownSignalBarrier`. [PR #167](https://github.com/real-logic/agrona/pull/167).
+* Be more specific about synchronizing on latches in `ShutdownSignalBarrier`. [PR #167](https://github.com/aeron-io/agrona/pull/167).
 * Add `SemanticVersion` for composing semantic version levels into an `int`.
-* Add ability to disable array printing on direct buffers during debugging via a system property. [PR #166](https://github.com/real-logic/agrona/pull/166).
+* Add ability to disable array printing on direct buffers during debugging via a system property. [PR #166](https://github.com/aeron-io/agrona/pull/166).
 
 # 0.9.32 (05 Feb 2019)
 * Add `Automatic-Module-Name` to help enable modular programs to use Agrona.
@@ -563,9 +563,9 @@
 * Upgrade to Byte Buddy 1.9.7.
 
 # 0.9.31 (30 Jan 2019)
-* Fix issue with merging properties from files into system properties. [Issue #164](https://github.com/real-logic/agrona/pull/164).
-* Add support for ASCII encoding natural numbers into direct buffers. [PR #163](https://github.com/real-logic/agrona/pull/163).
-* Update Javadoc on use of direct buffers to reflect usage from a state perspective. [Issue #161](https://github.com/real-logic/agrona/issues/161).
+* Fix issue with merging properties from files into system properties. [Issue #164](https://github.com/aeron-io/agrona/pull/164).
+* Add support for ASCII encoding natural numbers into direct buffers. [PR #163](https://github.com/aeron-io/agrona/pull/163).
+* Update Javadoc on use of direct buffers to reflect usage from a state perspective. [Issue #161](https://github.com/aeron-io/agrona/issues/161).
 * Add `SystemUtil.threadDump()` to allow for the programmatic triggering of a JVM thread dump.
 * Upgrade to Checkstyle 8.17.
 
@@ -577,7 +577,7 @@
 
 # 0.9.29 (06 Jan 2019)
 * On interrupt call the close failed action handler in 'AgentRunner'.
-* Fix issue with unblocking a full ring buffer. [Issue #160](https://github.com/real-logic/agrona/issues/160).
+* Fix issue with unblocking a full ring buffer. [Issue #160](https://github.com/aeron-io/agrona/issues/160).
 * Upgrade to Checkstyle 8.16.
 
 # 0.9.28 (16 Dec 2018)
@@ -619,7 +619,7 @@
 * Upgrade to Gradle 4.10.
 
 # 0.9.23 (18 Aug 2018)
-* Add support for maps with null values. [PR #154](https://github.com/real-logic/agrona/pull/154).
+* Add support for maps with null values. [PR #154](https://github.com/aeron-io/agrona/pull/154).
 * Fix memory leak with calling remove on entries iterator on maps keyed by object.
 * Fix issue with RingBuffers so they can work in big endian CPUs.
 * Upgrade to guava-testlib 25.1.
@@ -631,8 +631,8 @@
 * Added `ErrorLogReader.hasErrors()`.
 * If no active timers, then advance `currentTick` on poll if necessary. Add `DeadlineTimerWheel.resetStartTime()` method support.
 * Override write and flush methods on `DirectBufferOutputStream` to remove the unneeded `IOException`.
-* Correct resulting offset set in bounds check when writing into a `DirectBufferOutputStream`. [Issue #150](https://github.com/real-logic/agrona/issues/150).
-* Add `References` helper method that can be intrinsified. [PR #149](https://github.com/real-logic/agrona/pull/149).
+* Correct resulting offset set in bounds check when writing into a `DirectBufferOutputStream`. [Issue #150](https://github.com/aeron-io/agrona/issues/150).
+* Add `References` helper method that can be intrinsified. [PR #149](https://github.com/aeron-io/agrona/pull/149).
 * Upgrade to Gradle 4.9.
 * Upgrade to Mockito 2.20.1.
 
@@ -647,22 +647,22 @@
 # 0.9.20 (07 Jul 2018)
 * Remove the use of `sun.misc.Unsafe` from tests so that they no longer need to be forked.
 * Perform a single scan over existing errors in the `DistinctErrorLog` to reduce the significant allocation of walking stack traces.
-* Fix issue with putting `Integer.MIN_VALUE` rather than `Long.MIN_VALUE` into a buffer as ASCII for the `Long.MIN_VALUE`. [Issue #145](https://github.com/real-logic/agrona/issues/145).
+* Fix issue with putting `Integer.MIN_VALUE` rather than `Long.MIN_VALUE` into a buffer as ASCII for the `Long.MIN_VALUE`. [Issue #145](https://github.com/aeron-io/agrona/issues/145).
 * Upgrade to Checkstyle 8.11.
 * Upgrade to Gradle 4.8.1.
 
 # 0.9.19 (03 Jul 2018)
 * Add the ability to provide an expandable `MutableDirectBuffer` to `CopyBroadcastReceiver`.
 * Keep reference to underlying `ByteBuffer` in `AtomicCounter`, `UnsafeBufferPosition`, and `UnsafeBufferStatusIndicator`.
-* Fix `putBytes()` methods in `MappedResizeableBuffer`. [PR #144](https://github.com/real-logic/agrona/pull/144).
+* Fix `putBytes()` methods in `MappedResizeableBuffer`. [PR #144](https://github.com/aeron-io/agrona/pull/144).
 * Resent thread interrupt flag in `SleepingMillisIdleStrategy`.
 * Upgrade to Byte Buddy 1.8.10.
 * Upgrade to Mockito 2.19.0.
 * Upgrade to Checkstyle 8.10.1.
 
 # 0.9.18 (04 May 2018)
-* Allow caller to control `AgentRunner.close()` timeout behaviour. [PR #141](https://github.com/real-logic/agrona/pull/141).
-* Handle race condition between `File.length()` and `FileChannel.size()` in mark files. [PR #140](https://github.com/real-logic/agrona/pull/140).
+* Allow caller to control `AgentRunner.close()` timeout behaviour. [PR #141](https://github.com/aeron-io/agrona/pull/141).
+* Handle race condition between `File.length()` and `FileChannel.size()` in mark files. [PR #140](https://github.com/aeron-io/agrona/pull/140).
 * Upgrade to Shadow 2.0.4.
 * Upgrade to Checkstyle 8.10.
 
@@ -687,11 +687,11 @@
 * Upgrade to Shadow 2.0.3.
 
 # 0.9.15 (09 Mar 2018)
-* Add fast unordered remove methods to primitive arrays lists. PR [#135](https://github.com/real-logic/agrona/pull/135).
-* Make collections non final so they can be sub-classed. Issue [#133](https://github.com/real-logic/agrona/issues/133).
+* Add fast unordered remove methods to primitive arrays lists. PR [#135](https://github.com/aeron-io/agrona/pull/135).
+* Make collections non final so they can be sub-classed. Issue [#133](https://github.com/aeron-io/agrona/issues/133).
 
 # 0.9.14 (28 Feb 2018)
-* Improve error message for unaligned buffer access. PR [#130](https://github.com/real-logic/agrona/pull/130)
+* Improve error message for unaligned buffer access. PR [#130](https://github.com/aeron-io/agrona/pull/130)
 
 # 0.9.13 (23 Feb 2018)
 * Add `CountersReader.forEach` method that gives basic label information and the counter value.
@@ -699,25 +699,25 @@
 * Add `SystemUtil.getPid()`.
 * Add `MarkFile` to indicate the presence of a running service with supporting meta information.
 * Add toString methods to idle strategies for debugging.
-* Fix bug with `IntArrayList.addAt()` method. PR [#125](https://github.com/real-logic/agrona/issues/123).
+* Fix bug with `IntArrayList.addAt()` method. PR [#125](https://github.com/aeron-io/agrona/issues/123).
 * Change `CountersManager` to allow for a cool down period before a counter is reused.
 * Remove unnecessary throws clauses where APIs could do so.
 * Honour List equals and hash code implementations for primitive lists.
 * Improve collections iterators to be more compatible with standard collections and reduce footprint. Some of the changes are breaking as `IntIterator` has been replaced by inner classes.
-* Provide the ability to lookup a deadline for a given timer id on the `DeadlineTimerWheel`. Issue [#123](https://github.com/real-logic/agrona/issues/123).
+* Provide the ability to lookup a deadline for a given timer id on the `DeadlineTimerWheel`. Issue [#123](https://github.com/aeron-io/agrona/issues/123).
 * Return a boolean to indicate if `DeadlineTimerWheel.cancelTimer()` was successful.
-* Make hash set equals and hash code methods compatible with HashSet. PR [#121](https://github.com/real-logic/agrona/pull/121) 
+* Make hash set equals and hash code methods compatible with HashSet. PR [#121](https://github.com/aeron-io/agrona/pull/121) 
 * Upgrade to JShadow 2.0.2.
 * Upgrade to Checkstyle 8.8.
 * Upgrade to Gradle 4.5.1.
 
 # 0.9.12 (15 Dec 2017)
-* Add methods to put and parse numbers in ASCII format with direct buffers. [PR #118](https://github.com/real-logic/agrona/pull/118).
+* Add methods to put and parse numbers in ASCII format with direct buffers. [PR #118](https://github.com/aeron-io/agrona/pull/118).
 * Add methods to put a range of a `String` in ASCII into direct buffers.
 * Only allocate sub collections and iterators if used in hash map implementations.
-* Provide a flag to hash set construction so that they don't cache iterators. [PR #116](https://github.com/real-logic/agrona/pull/116).
+* Provide a flag to hash set construction so that they don't cache iterators. [PR #116](https://github.com/aeron-io/agrona/pull/116).
 * Rework `DeadlineTimerWheel` API to have consistent naming and don't advance the wheel until a tick is consumed.
-* Remove `IOException` for direct buffer stream wrapper signatures that cannot be thrown. [PR #113](https://github.com/real-logic/agrona/pull/113).
+* Remove `IOException` for direct buffer stream wrapper signatures that cannot be thrown. [PR #113](https://github.com/aeron-io/agrona/pull/113).
 * Upgrade to Mockito 2.15.0.
 * Upgrade to Checkstyle 8.5
 * Upgrade to JShadow 2.0.1.
@@ -726,8 +726,8 @@
 # 0.9.11 (15 Nov 2017)
 * Rework `DeadlineTimerWheel` to be more usable and efficient. API changes are breaking.
 * Apply cacheline padding to cached clocks to avoid false sharing.
-* Remove clearing of interrupted flag if agent thread is interrupted. PR [#112](https://github.com/real-logic/agrona/pull/112).
-* Raise the interrupted flag if the agent runner thread is interrupted in `AgentRunner.close()`. PR [#112](https://github.com/real-logic/agrona/pull/112).
+* Remove clearing of interrupted flag if agent thread is interrupted. PR [#112](https://github.com/aeron-io/agrona/pull/112).
+* Raise the interrupted flag if the agent runner thread is interrupted in `AgentRunner.close()`. PR [#112](https://github.com/aeron-io/agrona/pull/112).
 * Call `Agent.onClose()` if constructed even if a thread did not start via the `AgentRunner` to allow for cleanup.
 * Add support for querying the state of a counter and lingering counters to `CountersReader` and `CountersManager`.
 * Allow `AtomicCounter` to be publicly constructed and bring method names for increment inline with `AtomicBuffer`.
@@ -750,7 +750,7 @@
 * Change `BackoffIdleStrategy` to avoid false sharing on card table and adjacent objects.
 * Added `SystemUtil.loadPropertiesFiles()` to load a list of files, resources, URLs into System Properties.
 * Added `SystemUtil.isDebuggerAttached()` so that code such as timeouts can be adjusted.
-* Add `toString()` methods for direct buffer implementations. See issue [#106](https://github.com/real-logic/agrona/issues/106).
+* Add `toString()` methods for direct buffer implementations. See issue [#106](https://github.com/aeron-io/agrona/issues/106).
 * Upgrade to Checkstyle 8.3.
 * Upgrade to Byte Buddy 1.7.4.
 * Upgrade to Mockito 2.10.0.
@@ -759,7 +759,7 @@
 * Added `ConcurrentCountersManager` for threadsafe counters allocation and reclamation.
 * Restrict hash based collection to have a load factor in the range to 0.1 to 0.9.
 * Restrict the minimum capacity for Maps to be 8.
-* Ensure that get() complies with the `Map` contract of returning null if the element is missing, Issue [#98](https://github.com/real-logic/agrona/issues/98).
+* Ensure that get() complies with the `Map` contract of returning null if the element is missing, Issue [#98](https://github.com/aeron-io/agrona/issues/98).
 * Make the lifecycle consistent between `AgentRunner` and `AgentInvoker`.
 * `Agent` can now self terminate by throwing an `AgentTerminationException`.
 * Added `MutableInt` and `MutableLong`.
@@ -807,8 +807,8 @@
 * Update hash functions to better spread out a monotonic sequence of keys in collections.
 * Increase `AtomicCounter` label length from 124 to 380 bytes to allow for longer more descriptive labels.
 * Add `equals()` and `hashCode()` methods to the collections.
-* Clarify Javadoc for `RingBuffer.read()`. Issue [#95](https://github.com/real-logic/Agrona/issues/95).
-* Fix missing 0xFF mask on `DirectBufferInputStream.read()`. PR [#94](https://github.com/real-logic/Agrona/pull/94).
+* Clarify Javadoc for `RingBuffer.read()`. Issue [#95](https://github.com/aeron-io/Agrona/issues/95).
+* Fix missing 0xFF mask on `DirectBufferInputStream.read()`. PR [#94](https://github.com/aeron-io/Agrona/pull/94).
 * Upgrade to Checkstyle 7.6.1.
 * Upgrade to sevntu-checks 1.23.1.
 * Upgrade to Mockito 2.7.21.
@@ -818,7 +818,7 @@
 # 0.9.3 (22 Feb 2017)
 * Fixed project code style violations.
 * Reworked primitive hash sets so they don't expose the missing value concept and allow all possible values and fix bug relating to collections containing the missing value. **Note:** This has caused an API change to the `IntHashSet` and `LongHashSet` constructors, ensure you check your arguments here.
-* Java [Agent](https://github.com/real-logic/Agrona/wiki/Using-Agrona-agent) for checking access alignment to direct buffers.
+* Java [Agent](https://github.com/aeron-io/Agrona/wiki/Using-Agrona-agent) for checking access alignment to direct buffers.
 * Upgrade to Checkstyle 7.5.1.
 * Upgrade to Byte Buddy 1.6.9.
 * Upgrade to Gradle 3.4.
@@ -890,7 +890,7 @@
 * Update to Checkstyle 7.0.
 
 # 0.5.2 (29 Jun 2016)
-* Add [SBE](https://github.com/real-logic/simple-binary-encoding) interfaces for flyweights.
+* Add [SBE](https://github.com/aeron-io/simple-binary-encoding) interfaces for flyweights.
 * Allow access to underlying `FileChannel` for `MappedResizableBuffer`.
 * Javadoc improvements.
 * Make `isEmpty()` consistent with `poll()` for queue behaviour.
@@ -904,7 +904,7 @@
 * Update to Checkstyle 6.18.
 
 # 0.5.0 (22 Apr 2016)
-* `ExpandableArrayBuffer` and `ExpandableDirectBufferOutputSteam` so [SBE](https://github.com/real-logic/simple-binary-encoding) can write messages when the length is not known upfront.
+* `ExpandableArrayBuffer` and `ExpandableDirectBufferOutputSteam` so [SBE](https://github.com/aeron-io/simple-binary-encoding) can write messages when the length is not known upfront.
 * `ThreadHints.onSpinWait()` and apply it to `IdleStrategy`s.
 * Primitive specialised `replace()` methods on primitive keyed maps.
 * Update to Checkstyle 6.17.

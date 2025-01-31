@@ -1,7 +1,7 @@
 (Not to be confused with the Agrona Agent logging)
 
 Agrona provides a mechanism for encapsulating units of work and running them in using an arbitrary threading setup.
-The key interface is the [Agent](https://github.com/real-logic/agrona/blob/master/agrona/src/main/java/org/agrona/concurrent/Agent.java#L24), which is similar in a few ways to Java's `Runnable` interface in that there are various ways that a Runnable can be executed (e.g. as a Thread, submitted to a thread pool, etc).
+The key interface is the [Agent](https://github.com/aeron-io/agrona/blob/master/agrona/src/main/java/org/agrona/concurrent/Agent.java#L24), which is similar in a few ways to Java's `Runnable` interface in that there are various ways that a Runnable can be executed (e.g. as a Thread, submitted to a thread pool, etc).
 However, there  is an important distinction.
 The key execution method of the `Agent` interface is the `doWork` method.
 The purpose of this method is not to run indefinitely, but do a bounded amount of work then return and indicate how much work has been done.
@@ -17,7 +17,7 @@ Doing so could mean that other `Agent` instances would get starved of resources.
 
 # Running Agents
 
-The main class used to run agents is the [`AgentRunner`](https://github.com/real-logic/agrona/blob/master/agrona/src/main/java/org/agrona/concurrent/AgentRunner.java#L32) which allows one or more agents to be run together under a single `Runnable` interface.  
+The main class used to run agents is the [`AgentRunner`](https://github.com/aeron-io/agrona/blob/master/agrona/src/main/java/org/agrona/concurrent/AgentRunner.java#L32) which allows one or more agents to be run together under a single `Runnable` interface.  
 This is the glue between the Agrona concurrency model and Java's.  
 The `AgentRunner` can then be launched in a thread or submitted to a thread pool or whichever model the user likes to take.
 
