@@ -1,3 +1,11 @@
+## [2.2.4] - 2025-06-27
+### Changed
+* Bump `JUnit` to 5.13.2.
+* Bump `Checkstyle` to 10.26.0.
+
+### Fixed
+* Fix possible IndexOutOfBoundsException in MarkFile constructor which creates the parent directory. ([#337](https://github.com/aeron-io/agrona/pull/337]))
+
 ## [2.2.3] - 2025-06-20
 ### Changed
 * Publish release artifacts to Central Portal using OSSRH Staging API service.
@@ -1092,6 +1100,7 @@
 # 0.1 (16 Jan 2015)
 * Initial Release.
 
+[2.2.4]: https://github.com/aeron-io/agrona/releases/tag/2.2.4
 [2.2.3]: https://github.com/aeron-io/agrona/releases/tag/2.2.3
 [2.2.2]: https://github.com/aeron-io/agrona/releases/tag/2.2.2
 [2.2.1]: https://github.com/aeron-io/agrona/releases/tag/2.2.1
