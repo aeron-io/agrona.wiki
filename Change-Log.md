@@ -1,3 +1,93 @@
+## [2.3.0] - 2025-09-29
+* **[Breaking]** Changed `org.agrona.concurrent.ShutdownSignalBarrier` to use shutdown hooks instead of signals.
+
+  Previously `ShutdownSignalBarrier` relied on intercepting `SIGINT` and `SIGTERM` [OS signals](https://man7.org/linux/man-pages/man7/signal.7.html) by overriding JVM's signal handling which was preventing shutdown hooks from be executed. This in turn was breaking applications and frameworks that relied on shutdown hooks for clean termination.
+
+  New implementation uses shutdown hooks instead and requires `ShutdownSignalBarrier` to be explicitly closed.
+
+  _**NB: Failure to close `ShutdownSignalBarrier` might result in JVM not terminating!**_
+
+  As the result the code using `ShutdownSignalBarrier` needs to be updated:
+
+  - Old:
+
+  ```java
+  class UsageSample
+  {
+      public static void main(final String[] args) 
+      {
+          try (MyService service = new MyService())
+          {
+              new ShutdownSignalBarrier().await();
+          }
+      }
+  }
+  ```
+  
+  - New:
+  ```java
+  class UsageSample
+  { 
+      public static void main(final String[] args) 
+      {
+          try (ShutdownSignalBarrier barrier = new ShutdownSignalBarrier();
+               MyService service = new MyService())
+          {
+              barrier.await();
+          }
+      }
+  }
+  ```
+  In the above example `ShutdownSignalBarrier` is closed last to ensure that `service` terminates completely before `ShutdownSignalBarrier` closes which in turn allows JVM to exit.
+
+* **[Breaking]** Deprecated `org.agrona.concurrent.SigInt` for removal. Use `org.agrona.concurrent.ShutdownSignalBarrier` instead.
+
+  _**NB:** `org.agrona.concurrent.SigInt.register(java.lang.Runnable)` is unsafe as it overrides `SIGINT` signal handling of the JVM thus preventing shutdown hooks from being executed._
+
+  An example using `ShutdownSignalBarrier` instead of `SigInt`:
+
+  - Old:
+  ```java
+  class FlagSample
+  {
+      public static void main(final String[] args)
+      {
+          final AtomicBoolean running = new AtomicBoolean(false);
+          SigInt.register(() -> running.set(false));
+          while(running.get())
+          {
+              ...
+          }
+      }
+  }
+  ```
+  - New:
+  ```java
+  class FlagSample
+  {
+      public static void main(final String[] args)
+      {
+          final AtomicBoolean running = new AtomicBoolean(true);
+          try (ShutdownSignalBarrier barrier = new ShutdownSignalBarrier(() -> running.set(false))
+          {
+              while (running.get())
+              {
+                  ...
+              }
+          }
+      }
+  }
+  ```
+
+* AtomicCounter minor javadoc improvements. ([#338](https://github.com/aeron-io/agrona/pull/338))
+* Upgrade to `Gradle` 9.1.0.
+* Upgrade to `ByteBuddy` 1.17.7.
+* Upgrade to `Checkstyle` 11.1.0.
+* Upgrade to `JUnit` 5.13.4.
+* Upgrade to `Mockito` 5.20.0.
+* Upgrade to `Shadow` 9.2.2.
+* Upgrade to `Versions` 0.53.0.
+
 ## [2.3.0-rc1] - 2025-09-03
 * **Breaking:** Deprecated `org.agrona.concurrent.SigInt` for removal. Use
 `org.agrona.concurrent.ShutdownSignalBarrier` instead.
@@ -1199,6 +1289,7 @@
 # 0.1 (16 Jan 2015)
 * Initial Release.
 
+[2.3.0]: https://github.com/aeron-io/agrona/releases/tag/2.3.0
 [2.3.0-rc1]: https://github.com/aeron-io/agrona/releases/tag/2.3.0-rc1
 [2.2.4]: https://github.com/aeron-io/agrona/releases/tag/2.2.4
 [2.2.3]: https://github.com/aeron-io/agrona/releases/tag/2.2.3
