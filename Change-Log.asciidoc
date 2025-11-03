@@ -1,3 +1,10 @@
+== 2.3.1 (2025-11-03)
+
+* Fixed racy file creation in `org.agrona.MarkFile.mapNewOrExistingMarkFile`. (https://github.com/aeron-io/agrona/issues/340[#340])
+* Upgrade to `ByteBuddy` 1.17.8.
+* Upgrade to `Checkstyle` 12.1.1.
+* Upgrade to `JUnit` 6.0.1.
+
 == 2.3.0 (2025-09-29)
 
 * *[Breaking]* Changed `org.agrona.concurrent.ShutdownSignalBarrier` to use shutdown hooks instead of signals.
