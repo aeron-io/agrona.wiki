@@ -1,3 +1,3 @@
 ## Agrona
 
-1. [Change Log](Change-Log)
+1. [Agent Concurrency Model](Agent-Concurrency-Model)
